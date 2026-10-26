@@ -1,18 +1,5 @@
 [
     {
-        "authors": "D Deneire, PY Legros, P Fisette",
-        "title": "\" Identification de la cinématique de la colonne vertébrale sur la base des centrales inertielles IMU",
-        "venue": "Ecole polytechnique de Louvain",
-        "year": "2018",
-        "url": "https://dial.uclouvain.be/downloader/downloader.php?pid=thesis%3A14695&datastream=PDF_01&cover=cover-mem",
-        "doi": "https://hdl.handle.net/2078.2/6256",
-        "product": "x-IMU",
-        "tags": [
-            "Biomechanics"
-        ],
-        "comment": ""
-    },
-    {
         "authors": "TK Vinayak",
         "title": "3D Body Tracking for Gait Tracking with Foot Mounted IMU and Target-Tracking Camera",
         "venue": "Nara Institute of science and technology",
@@ -1674,7 +1661,7 @@
         "comment": ""
     },
     {
-        "authors": "M Fiedeń, M Olinski",
+        "authors": "Mateusz Fiedeń and Michał Olinski",
         "title": "Comparative Performance of Inertial Sensors for Mobile Robot Stability Monitoring",
         "venue": "European Conference on Mechanism Science",
         "year": "2026",
@@ -3153,6 +3140,19 @@
         "comment": ""
     },
     {
+        "authors": "Denis Deneire and Pierre-Yves Legros",
+        "title": "Identification de la cinématique de la colonne vertébrale sur la base des centrales inertielles IMU",
+        "venue": "Masters Theses, Université catholique de Louvain",
+        "year": "2018",
+        "url": "https://dial.uclouvain.be/downloader/downloader.php?pid=thesis%3A14695&datastream=PDF_01&cover=cover-mem",
+        "doi": "https://hdl.handle.net/2078.2/6256",
+        "product": "x-IMU",
+        "tags": [
+            "Biomechanics"
+        ],
+        "comment": ""
+    },
+    {
         "authors": "B Sawaryn, M Klaassen, BJ Van Beijnum, H Zwart",
         "title": "Identification of Movements and Postures Using Wearable Sensors for Implementation in a Bi-Hormonal Artificial Pancreas System",
         "venue": "Sensors",
@@ -3798,6 +3798,21 @@
         "comment": ""
     },
     {
+        "authors": "Julien Lebleu, Thierry Gosseye, Christine Detrembleur, Philippe Mahaudens, Olivier Cartiaux, and Massimo Penta",
+        "title": "Lower Limb Kinematics Using Inertial Sensors during Locomotion: Accuracy and Reproducibility of Joint Angle Calculations with Different Sensor-to-Segment Calibrations",
+        "venue": "Sensors",
+        "year": "2020",
+        "url": "https://www.mdpi.com/1424-8220/20/3/715",
+        "doi": "https://doi.org/10.3390/s20030715",
+        "product": "x-IMU",
+        "tags": [
+            "Gait",
+            "Biomechanics",
+            "IMU Development"
+        ],
+        "comment": ""
+    },
+    {
         "authors": "Matos, Saulo N. and Coletti, Otávio F. and Zimmer, Rafael and Filho, Fernando U. and de Carvalho, Ricardo C.C. L. and da Silva, Victor R. and Franco, Jorge L. and Pinto, Thomas V. B. and de Barros, Luiz G. D. and Ranieri, Caetano M. and Lopes, Bruno E. and Silva, Diego F. and Ueyama, Jó and Pessin, Gustavo",
         "title": "Machine Learning Techniques for Improving Multiclass Anomaly Detection on Conveyor Belts",
         "venue": "2024 IEEE International Instrumentation and Measurement Technology Conference (I2MTC)",
@@ -3929,6 +3944,21 @@
         "product": "NGIMU",
         "tags": [
             "Marine"
+        ],
+        "comment": ""
+    },
+    {
+        "authors": "Jason Metzger, Murray Snyder, John Burks, and Hyung Kang",
+        "title": "Measurement of Ship Air Wake Impact on a Remotely Piloted Aerial Vehicle",
+        "venue": "American Helicopter Society 68th Annual Forum, Fort Worth, TX",
+        "year": "2012",
+        "url": "https://saemobilus.sae.org/papers/measurement-ship-air-wake-impact-a-remotely-piloted-aerial-vehicle-vfs-f68-000074",
+        "doi": "https://saemobilus.sae.org/papers/measurement-ship-air-wake-impact-a-remotely-piloted-aerial-vehicle-vfs-f68-000074",
+        "product": "x-IMU",
+        "tags": [
+            "Robotics",
+            "Marine",
+            "Aerospace"
         ],
         "comment": ""
     },
@@ -4538,6 +4568,20 @@
         "comment": ""
     },
     {
+        "authors": "Mateusz Fiedeń and Michał Olinski",
+        "title": "Performance of an Inclinometer for Inertia-Based Robotic Stability Monitoring System Under Cross-Axis Angular Deviations",
+        "venue": "Sensors",
+        "year": "2026",
+        "url": "https://www.mdpi.com/1424-8220/26/21/6831",
+        "doi": "https://doi.org/10.3390/s26216831",
+        "product": "NGIMU",
+        "tags": [
+            "Robotics",
+            "IMU Development"
+        ],
+        "comment": ""
+    },
+    {
         "authors": "Q. Wang and H. Luo and L. Ye and A. Men and F. Zhao and Y. Huang and C. Ou",
         "title": "Personalized Stride-Length Estimation based on Active Online Learning",
         "venue": "IEEE Internet of Things Journal",
@@ -4716,6 +4760,20 @@
         "comment": ""
     },
     {
+        "authors": "Xinyi Fu, Zhaoyuan Wan, Zhizhang Li, Suiyuan Wang, Te Zhang, Hui Zhang, Longbin Zhang, Xueyu Zhu, and Ruoli Wang",
+        "title": "Predicting Ground Reaction Forces by LSTM Neural Networks with Multi-modal Data",
+        "venue": "2026 41st Youth Academic Annual Conference of Chinese Association of Automation (YAC)",
+        "year": "2026",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11615719/",
+        "doi": "https://doi.org/10.1109/YAC71005.2026.11615719",
+        "product": "x-IMU3",
+        "tags": [
+            "Gait",
+            "Biomechanics"
+        ],
+        "comment": ""
+    },
+    {
         "authors": "Felix Lichtenegger and Andreas Kröpfl and Claude Leiner and Christian Sommer and Christian Krutzler and Andreas P. Weiss",
         "title": "Privacy preserving image sensor based visible light positioning receiver utilizing an ultra-flat singlet lens with high field-of-view and high aperture",
         "venue": "Optics Communications",
@@ -4738,6 +4796,20 @@
         "product": "x-IMU",
         "tags": [
             "Biomechanics"
+        ],
+        "comment": ""
+    },
+    {
+        "authors": "Adrien Mixte",
+        "title": "Projet ibNav: développement d'un prototype de capture de mouvements et de navigation intérieure basé sur l'utilisation de plateformes IMU-MEMS à faible coût",
+        "venue": "Masters Theses, École de technologie supérieure",
+        "year": "2015",
+        "url": "https://espace.etsmtl.ca/id/eprint/1510/",
+        "doi": "https://espace.etsmtl.ca/id/eprint/1510/",
+        "product": "x-IMU",
+        "tags": [
+            "Navigation",
+            "IMU Development"
         ],
         "comment": ""
     },
@@ -4833,6 +4905,20 @@
             "Robotics",
             "Marine",
             "Navigation"
+        ],
+        "comment": ""
+    },
+    {
+        "authors": "Marco Antonio Lira-Zamacona, Alma Delhi De León-Hernández, Carlos Omar López-López, and Adriana Martínez-Hernández",
+        "title": "Quantitative Gait Analysis Using Inertial Sensors: The Influence of Sensor Configuration on Extracted Gait Parameters",
+        "venue": "Journal of Functional Morphology and Kinesiology",
+        "year": "2026",
+        "url": "https://www.mdpi.com/2411-5142/11/4/433",
+        "doi": "https://doi.org/10.3390/jfmk11040433",
+        "product": "x-IMU",
+        "tags": [
+            "Gait",
+            "IMU Development"
         ],
         "comment": ""
     },

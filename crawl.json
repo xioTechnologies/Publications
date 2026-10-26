@@ -220,6 +220,17 @@
         "comment": ""
     },
     {
+        "authors": "J Wodecki, P Dąbek, P Krot, A Wróblewski, R Zimroz",
+        "title": "A Method for Assessing the Performance of Breaking Hammers Based on Acoustic Signal and Video Analysis",
+        "venue": "Applied Sciences",
+        "year": "2025",
+        "url": "https://www.mdpi.com/2076-3417/15/18/10076",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "C Vandamme",
         "title": "A model-and experiment-based study of gait variability in health and Parkinson's disease",
         "venue": "NA",
@@ -302,17 +313,6 @@
         "venue": "Extended Abstracts of the 2021 CHI …",
         "year": "2021",
         "url": "https://dl.acm.org/doi/abs/10.1145/3411763.3451630",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
-        "authors": "SH Eom, SJ Na, SH Lee, SH Park, EH Lee",
-        "title": "A Preliminary Study of Ankle Variable Hybrid Above-knee Prostheses.",
-        "venue": "ICINCO (1)",
-        "year": "2019",
-        "url": "https://www.scitepress.org/PublishedPapers/2019/79528/79528.pdf",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -550,6 +550,17 @@
         "comment": ""
     },
     {
+        "authors": "DM Rodríguez Martín, C Pérez López",
+        "title": "A waist-worn inertial measurement unit for Parkinson's disease long-term monitoring",
+        "venue": "Sensors",
+        "year": "2017",
+        "url": "https://upcommons.upc.edu/entities/publication/27e8bfe7-69af-4ac2-b7f0-eb81840f4eef",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "V Tsaknaki, L Elblaus",
         "title": "A Wearable Nebula Material Investigations of Implicit Interaction",
         "venue": "… of the Thirteenth International Conference on …",
@@ -643,17 +654,6 @@
         "venue": "Hydrology …",
         "year": "2016",
         "url": "https://iwaponline.com/hr/article-abstract/47/3/591/1328",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
-        "authors": "T Alhersh, S Brahim Belhaouari",
-        "title": "Action recognition using local visual descriptors and inertial data",
-        "venue": "European Conference on …",
-        "year": "2019",
-        "url": "https://link.springer.com/chapter/10.1007/978-3-030-34255-5_9",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -841,17 +841,6 @@
         "venue": "… on Robotics, Control …",
         "year": "2025",
         "url": "https://ieeexplore.ieee.org/abstract/document/11355225/",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
-        "authors": "A Sandru, S Rabizade",
-        "title": "An Experimental Setup for Small-Scale Model Ice Tracking",
-        "venue": "International …",
-        "year": "2026",
-        "url": "https://asmedigitalcollection.asme.org/OMAE/proceedings-abstract/OMAE2026/89541/1236166",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -1166,11 +1155,11 @@
         "comment": ""
     },
     {
-        "authors": "SE Green-Mateu, J Tallamy, K Hutchins",
-        "title": "AUGI: Multimodal Gestural and Tactile Control for Acoustic Wind and Brass Instruments",
-        "venue": "Proceedings of the 28th …",
-        "year": "2026",
-        "url": "https://dl.acm.org/doi/abs/10.1145/3776574.3832534",
+        "authors": "I DE THYSEBAERT, R RONSSE, A JANKOVSKI",
+        "title": "Augmented feedback for lower-limb amputees",
+        "venue": "NA",
+        "year": "NA",
+        "url": "https://thesis.dial.uclouvain.be/server/api/core/bitstreams/3a2a5bbd-e109-4df3-8df4-f8a688d9c00c/content",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -1214,7 +1203,7 @@
         "title": "Automatic Page-Turner for Pianists",
         "venue": "HCI International 2020-Late Breaking Papers …",
         "year": "2020",
-        "url": "https://books.google.com/books?hl=en&lr=&id=jpsDEAAAQBAJ&oi=fnd&pg=PA209&dq=%22x-io+Technologies%22&ots=Md1MjpiqEL&sig=JM1hRHWPKZZeYE4OoeQexHUeQpA",
+        "url": "https://books.google.co.uk/books?hl=en&lr=&id=jpsDEAAAQBAJ&oi=fnd&pg=PA209&dq=%22x-io+Technologies%22&ots=Md1NpgfowO&sig=BppgukF_9t6SN-WIl9cIe7hMPEg",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -1226,17 +1215,6 @@
         "venue": "International Conference on Human …",
         "year": "2020",
         "url": "https://link.springer.com/chapter/10.1007/978-3-030-60117-1_15",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
-        "authors": "R Droste, L Drukker, AT Papageorghiou",
-        "title": "Automatic probe movement guidance for freehand obstetric ultrasound",
-        "venue": "… Conference on Medical …",
-        "year": "2020",
-        "url": "https://link.springer.com/chapter/10.1007/978-3-030-59716-0_56",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -1314,17 +1292,6 @@
         "venue": "medRxiv",
         "year": "2025",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12633563/",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
-        "authors": "B Fan, Q Li, C Wang, T Liu",
-        "title": "Calibration platform for wearable 3D motion sensors",
-        "venue": "NA",
-        "year": "2018",
-        "url": "https://digital-library.theiet.org/doi/abs/10.1049/PBCE137E_ch11",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -1562,6 +1529,17 @@
         "comment": ""
     },
     {
+        "authors": "XZ Zheng, S Watanabe",
+        "title": "CordVIEW II: A New Fine-Diameter Cord-Like Vehicle System for Search and Inspection in Exploring Workspace, Mark II–Basic Functional Segments, Integration, and …",
+        "venue": "2018 IEEE International Conference …",
+        "year": "2018",
+        "url": "https://ieeexplore.ieee.org/abstract/document/8812325/",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "L Elblaus",
         "title": "Crafting New Interfaces for Musical Expression",
         "venue": "NA",
@@ -1672,11 +1650,11 @@
         "comment": ""
     },
     {
-        "authors": "G Sala",
-        "title": "Design and feasibility tests of a hybrid cooperative FES-exosuit for shoulder assistance and rehabilitation.",
+        "authors": "JB Milam",
+        "title": "Design and evaluation of novel attitude estimation system using mems sensors for indoor uas",
         "venue": "NA",
-        "year": "2024",
-        "url": "https://www.politesi.polimi.it/handle/10589/247670",
+        "year": "2018",
+        "url": "https://search.proquest.com/openview/d47e820e58c6d415c6ac7124b7b7de6a/1?pq-origsite=gscholar&cbl=18750&diss=y",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -1826,17 +1804,6 @@
         "comment": ""
     },
     {
-        "authors": "OM Alaoui",
-        "title": "Developing a Human-Machine Control Interface for the Detection of Motion Intentions in a Self-Balanced Lower-Limb Exoskeleton",
-        "venue": "NA",
-        "year": "2021",
-        "url": "https://theses.hal.science/tel-03866856/",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
         "authors": "K Gibb, N Yovchev, C Aubertin",
         "title": "Developing an Instrumentation Package to Measure Noise and Vibration in Neonatal Patient Transport",
         "venue": "2023 IEEE …",
@@ -1853,17 +1820,6 @@
         "venue": "NA",
         "year": "2021",
         "url": "https://search.proquest.com/openview/970134fc59b1e0f3ebd1d774b38be74c/1?pq-origsite=gscholar&cbl=18750&diss=y",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
-        "authors": "JS Akins",
-        "title": "Development and evaluation of instrumented soccer equipment to collect ankle joint kinematics in the field",
-        "venue": "NA",
-        "year": "2013",
-        "url": "https://search.proquest.com/openview/616dbb0b35d6f538075171736f5a21f7/1?pq-origsite=gscholar&cbl=18750",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -1980,17 +1936,6 @@
         "comment": ""
     },
     {
-        "authors": "J Park, J Kim",
-        "title": "Development of Foot Devices for Virtual Reality",
-        "venue": "2018 18th International Conference on Control …",
-        "year": "2018",
-        "url": "https://ieeexplore.ieee.org/abstract/document/8571702/",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
         "authors": "R Nagy, I Szalai",
         "title": "Development of machine learning assisted suspension vibration data-based road quality classification system",
         "venue": "19th IMEKO TC10 Conference, Delft, Netherlands",
@@ -2068,17 +2013,6 @@
         "comment": ""
     },
     {
-        "authors": "A Habl",
-        "title": "Dynamic control of multiple vehicles moving along the same rail in automated vehicle storage and retrieval systems",
-        "venue": "International Conference on Modeling & Applied …",
-        "year": "2020",
-        "url": "https://www.cal-tek.eu/proceedings/i3m/2018/mas/020/",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
         "authors": "J Molina, S Hirai",
         "title": "Dynamic landing gear for balancing a multirotor helicopter",
         "venue": "2017 International Conference on …",
@@ -2139,17 +2073,6 @@
         "venue": "… American journal of …",
         "year": "2020",
         "url": "https://academic.oup.com/ajcn/advance-article-abstract/doi/10.1093/ajcn/nqaa126/5848530?redirectedFrom=fulltext&itm_medium=sidebar&itm_content=ajcn&itm_source=trendmd-widget&itm_campaign=trendmd-pilot&utm_campaign=The_American_Journal_of_Clinical_Nutrition_TrendMD_0&utm_source=TrendMD&utm_medium=cpc",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
-        "authors": "M Connysson, M Rhodin, A Bergh",
-        "title": "Effects of horse housing on musculoskeletal system post-exercise recovery",
-        "venue": "Comparative Exercise …",
-        "year": "2021",
-        "url": "https://brill.com/view/journals/cep/17/5/article-p421_2.xml",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -2237,7 +2160,7 @@
         "title": "Enactive Steering of Simulations for Scientific Computing",
         "venue": "Virtual Reality: Recent …",
         "year": "2022",
-        "url": "https://books.google.com/books?hl=en&lr=&id=IfyGEAAAQBAJ&oi=fnd&pg=PA179&dq=%22x-io+Technologies%22&ots=ets7uxNOC3&sig=arWROiWDkLIjEkFQAt_gjTsbtbg",
+        "url": "https://books.google.co.uk/books?hl=en&lr=&id=IfyGEAAAQBAJ&oi=fnd&pg=PA179&dq=%22x-io+Technologies%22&ots=ets8AoKMt-&sig=0JUSQ2hZmMBekvlQtneDMQzJd6U",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -2431,17 +2354,6 @@
         "comment": ""
     },
     {
-        "authors": "G Dubus, R Bresin",
-        "title": "Exploration and evaluation of a system for interactive sonification of elite rowing",
-        "venue": "Sports Engineering",
-        "year": "2015",
-        "url": "https://link.springer.com/article/10.1007/s12283-014-0164-0",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
         "authors": "PR Kantan, MB Hansen, JJ Foldager, FS Fjeldgaard",
         "title": "Exploring Auditory Biofeedback Paradigms for Gait Training in Children with Cerebral Palsy: A User-Centered Design Study",
         "venue": "medRxiv",
@@ -2479,7 +2391,7 @@
         "title": "Facilitating the Development of Interactive Wheelchair Sonifications",
         "venue": "Innovation in Music: Current Research …",
         "year": "2026",
-        "url": "https://books.google.com/books?hl=en&lr=&id=g6i_EQAAQBAJ&oi=fnd&pg=RA1-PT308&dq=%22x-io+Technologies%22&ots=XEzQeJpPiK&sig=OOvGJW9MyXyuNhxdpB3dPwwUZEw",
+        "url": "https://books.google.co.uk/books?hl=en&lr=&id=g6i_EQAAQBAJ&oi=fnd&pg=RA1-PT308&dq=%22x-io+Technologies%22&ots=XEzRkAlWgP&sig=cSl4VryPk8DPHAKNRH4u2DLFXw8",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -2739,17 +2651,6 @@
         "comment": ""
     },
     {
-        "authors": "Ú Monaghan",
-        "title": "Harp and electronics: Composition, design, and performance",
-        "venue": "Contemporary Music Review",
-        "year": "2019",
-        "url": "https://www.tandfonline.com/doi/abs/10.1080/07494467.2019.1706349",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
         "authors": "B Di Donato, J Dooley, L Coccioli",
         "title": "HarpCI, empowering performers to control and transform harp sounds in live performance",
         "venue": "Contemporary music review",
@@ -2926,17 +2827,6 @@
         "comment": ""
     },
     {
-        "authors": "B des Bouvrie",
-        "title": "Improving rgbd indoor mapping with imu data",
-        "venue": "Rgbd Camera",
-        "year": "2011",
-        "url": "https://repository.tudelft.nl/file/File_a4fc295a-7cba-42a6-bd48-e46b4c1f120b",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
         "authors": "B Fan, Q Li, T Liu",
         "title": "Improving the accuracy of wearable sensor orientation using a two-step complementary filter with state machine-based adaptive strategy",
         "venue": "Measurement Science and Technology",
@@ -2964,6 +2854,17 @@
         "venue": "Journal of the Korean Society of …",
         "year": "2025",
         "url": "http://journal.ksmte.kr/xml/44690/44690.pdf",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
+        "authors": "C Crema, A Depari, A Flammini",
+        "title": "IMU-based solution for automatic detection and classification of exercises in the fitness scenario",
+        "venue": "2017 IEEE Sensors …",
+        "year": "2017",
+        "url": "https://ieeexplore.ieee.org/abstract/document/7894068/",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -3113,6 +3014,17 @@
         "comment": ""
     },
     {
+        "authors": "B Fan, L Zhang, S Cai, M Du, T Liu, Q Li, P Shull",
+        "title": "Influence of sampling rate on wearable IMU orientation estimation accuracy for human movement analysis",
+        "venue": "Sensors",
+        "year": "2025",
+        "url": "https://www.mdpi.com/1424-8220/25/7/1976",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "S Context-Aware, I WSN",
         "title": "Instrumentation in IoT Era (ISSI)",
         "venue": "NA",
@@ -3157,6 +3069,17 @@
         "comment": ""
     },
     {
+        "authors": "M Sarajchi, E Pasteau, N Guerin",
+        "title": "Intention-Driven Control of a Cable-Driven Upper-Limb Exoskeleton Using Multimodal Vision–Inertial Sensing",
+        "venue": "… on Medical Robotics …",
+        "year": "2026",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11733976/",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "D Bilic, T Uzunovic, E Golubovic",
         "title": "Internet of things-based system for physical rehabilitation monitoring",
         "venue": "2017 XXVI …",
@@ -3190,11 +3113,33 @@
         "comment": ""
     },
     {
+        "authors": "K Hadian Haghighi",
+        "title": "Introducing a New Performance Metric to Quantify the Risk of Exposure to Infection Using Electronic Monitoring Systems",
+        "venue": "NA",
+        "year": "2022",
+        "url": "https://utoronto.scholaris.ca/items/3f7012ff-c324-4233-b707-e533b5936b9a",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "D Cristaudo, B Bruder, JA Puleo",
         "title": "Intrumented surrogate munitions for nearshore unexploded ordnance mobility studies—Design and measurement capabilities",
         "venue": "OCEANS 2017-Anchorage",
         "year": "2017",
         "url": "https://ieeexplore.ieee.org/abstract/document/8232074/",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
+        "authors": "M Merad, É de Montalivet, A Roby-Brami",
+        "title": "Intuitive control of a prosthetic elbow",
+        "venue": "Converging Clinical and …",
+        "year": "2016",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-319-46669-9_80",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -3509,6 +3454,17 @@
         "comment": ""
     },
     {
+        "authors": "J Metzger, M Snyder, J Burks",
+        "title": "Measurement of ship air wake impact on a remotely piloted aerial vehicle",
+        "venue": "… 68-Ft. Worth, TX 2012 68",
+        "year": "2012",
+        "url": "https://saemobilus.sae.org/papers/measurement-ship-air-wake-impact-a-remotely-piloted-aerial-vehicle-vfs-f68-000074",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "M Safonova, K Nirmal, AG Sreejith, M Sarpotdar",
         "title": "Measurements of gondola motion on a stratospheric balloon flight",
         "venue": "arXiv preprint arXiv …",
@@ -3641,6 +3597,17 @@
         "comment": ""
     },
     {
+        "authors": "H Charte García",
+        "title": "Monitorización de la actividad diaria mediante el uso de una unidad de medición inercial",
+        "venue": "NA",
+        "year": "2014",
+        "url": "https://upcommons.upc.edu/entities/publication/2e5a8472-b921-4cad-9125-20d07dc7dbc8",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "C Osterloh, T Pionteck, E Maehle",
         "title": "MONSUN II: A small and inexpensive AUV for underwater swarms",
         "venue": "ROBOTIK 2012; 7th German …",
@@ -3690,6 +3657,17 @@
         "venue": "Frontiers in …",
         "year": "2018",
         "url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2018.00041/full",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
+        "authors": "V Parikh",
+        "title": "Multi Axis Flight Control Software for a Biomimetic Ornithopter in Confined Space Navigation",
+        "venue": "2026 23rd International Conference on Electrical …",
+        "year": "2026",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11734983/",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -3806,6 +3784,17 @@
         "comment": ""
     },
     {
+        "authors": "RMA Van Der Slikke, MAM Berger",
+        "title": "New methods for mobility performance measurement in wheelchair basketball",
+        "venue": "ISBS-Conference …",
+        "year": "2016",
+        "url": "https://ojs.ub.uni-konstanz.de/cpa/article/view/7107",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "N Harrison, G Parton",
         "title": "New technology and approaches for audio education as a response to covid-19",
         "venue": "The Australasian Sound Archive",
@@ -3894,6 +3883,17 @@
         "comment": ""
     },
     {
+        "authors": "P Georgiadis, M Hasenjäger, D Voudouris, C Wiebel",
+        "title": "On the temporal dynamics of head and eye movements for real-world walking behavior",
+        "venue": "NA",
+        "year": "2025",
+        "url": "https://www.honda-ri.de/pubs/pdf/6447.pdf",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "M Hasenjäger, CB Wiebel-Herboth",
         "title": "On utilizing gaze behavior to predict movement transitions during natural human walking on different terrains",
         "venue": "Plos one",
@@ -3921,6 +3921,17 @@
         "venue": "Proceedings of the 30th …",
         "year": "2018",
         "url": "https://dl.acm.org/doi/abs/10.1145/3286689.3286692",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
+        "authors": "A Junaedy, H Masuta, Y Fuse, K Sawai",
+        "title": "Onboard Modular Control and Planning for Autonomous Indoor UAV Navigation on Resource-Constrained CPUs",
+        "venue": "Journal of Robotics …",
+        "year": "2025",
+        "url": "https://www.jstage.jst.go.jp/article/jrobomech/37/6/37_1519/_article/-char/ja/",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -4048,22 +4059,22 @@
         "comment": ""
     },
     {
-        "authors": "Q Wang, L Ye, H Luo, A Men, F Zhao, C Ou",
-        "title": "Pedestrian walking distance estimation based on smartphone mode recognition",
-        "venue": "Remote Sensing",
-        "year": "2019",
-        "url": "https://www.mdpi.com/2072-4292/11/9/1140",
+        "authors": "J Machaj, J Racko, P Brida",
+        "title": "Performance Comparison of Sensor Implemented in Smartphones with X-IMU",
+        "venue": "International Conference on Computational …",
+        "year": "2016",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-319-45246-3_18",
         "doi": "NA",
         "product": "NA",
         "tags": [],
         "comment": ""
     },
     {
-        "authors": "J Machaj, J Racko, P Brida",
-        "title": "Performance Comparison of Sensor Implemented in Smartphones with X-IMU",
-        "venue": "International Conference on Computational …",
-        "year": "2016",
-        "url": "https://link.springer.com/chapter/10.1007/978-3-319-45246-3_18",
+        "authors": "M Fiedeń, M Olinski",
+        "title": "Performance of an Inclinometer for Inertia-Based Robotic Stability Monitoring System Under Cross-Axis Angular Deviations",
+        "venue": "Sensors",
+        "year": "2026",
+        "url": "https://www.mdpi.com/1424-8220/26/21/6831",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -4092,6 +4103,17 @@
         "comment": ""
     },
     {
+        "authors": "E Brooks",
+        "title": "Physical Movement Demands of Training and Competition in Elite Netball",
+        "venue": "NA",
+        "year": "2020",
+        "url": "https://dro.deakin.edu.au/articles/thesis/Physical_Movement_Demands_of_Training_and_Competition_in_Elite_Netball/22565386/1/files/40042582.pdf",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "D Bisig, P Palacio, M Romero",
         "title": "PIANO & DANCER (Paper) Topics: Dance and Music",
         "venue": "NA",
@@ -4108,6 +4130,17 @@
         "venue": "Proceedings of the 19th Generative Art …",
         "year": "2016",
         "url": "http://stocos.com/publicaciones/PianoAndDancer_08.11.2016.pdf",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
+        "authors": "D Bisig, P Palacio, M Romero",
+        "title": "Piano&Dancer-Interaction Between a Dancer and an AcousticInstrument",
+        "venue": "19th Generative Art Conference …",
+        "year": "2016",
+        "url": "https://www.academia.edu/download/101010572/Piano_Dancer_20-_20Interaction_20Between_20a_20Dancer_20and_20an_20Acoustic_20Instrument.pdf",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -4158,6 +4191,17 @@
         "comment": ""
     },
     {
+        "authors": "X Fu, Z Wan, Z Li, S Wang, T Zhang",
+        "title": "Predicting Ground Reaction Forces by LSTM Neural Networks with Multi-modal Data",
+        "venue": "2026 41st Youth …",
+        "year": "2026",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11615719/",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "F Lichtenegger, A Kroepfl, C Leiner, C Sommer",
         "title": "Privacy preserving image sensor based visible light positioning receiver utilizing an ultra-flat singlet lens with high field-of-view and high aperture",
         "venue": "Optics …",
@@ -4174,6 +4218,17 @@
         "venue": "NA",
         "year": "2012",
         "url": "https://amsacta.unibo.it/id/eprint/3360/1/3DAHM2012_Proceedings_on_line.pdf",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
+        "authors": "A Mixte",
+        "title": "Projet ibNav: développement d'un prototype de capture de mouvements et de navigation intérieure basé sur l'utilisation de plateformes IMU-MEMS à faible coût",
+        "venue": "NA",
+        "year": "2015",
+        "url": "https://espace.etsmtl.ca/id/eprint/1510/",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -4257,11 +4312,11 @@
         "comment": ""
     },
     {
-        "authors": "T Kriechbaumer, K Blackburn, TP Breckon, O Hamilton",
-        "title": "Quantitative evaluation of stereo visual odometry for autonomous vessel localisation in inland waterway sensing applications",
-        "venue": "Sensors",
-        "year": "2015",
-        "url": "https://www.mdpi.com/1424-8220/15/12/31869",
+        "authors": "MA Lira-Zamacona, AD De León-Hernández",
+        "title": "Quantitative Gait Analysis Using Inertial Sensors: The Influence of Sensor Configuration on Extracted Gait Parameters",
+        "venue": "Journal of Functional …",
+        "year": "2026",
+        "url": "https://www.mdpi.com/2411-5142/11/4/433",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -4503,7 +4558,7 @@
         "title": "Response Vigor",
         "venue": "Non-human Primate …",
         "year": "2022",
-        "url": "https://books.google.com/books?hl=en&lr=&id=1wxYEAAAQBAJ&oi=fnd&pg=PA90&dq=%22x-io+Technologies%22&ots=IDCH3u0yg_&sig=GUwwcR0vnwbOeigJH3mJmKtsl3Y",
+        "url": "https://books.google.co.uk/books?hl=en&lr=&id=1wxYEAAAQBAJ&oi=fnd&pg=PA90&dq=%22x-io+Technologies%22&ots=IDCI9lZujY&sig=4TVzUPnPSf5zol_7uIObaS6sB4E",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -4559,6 +4614,17 @@
         "venue": "Neural Networks for …",
         "year": "2021",
         "url": "https://depositonce.tu-berlin.de/bitstreams/8f097f8e-2626-4e5b-951f-93d85a435243/download#page=114",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
+        "authors": "S Valenti",
+        "title": "Ricerca, sviluppo, implementazione e test di sistemi inerziali per applicazioni di AAL e di riabilitazione motoria",
+        "venue": "NA",
+        "year": "2017",
+        "url": "https://iris.univpm.it/handle/11566/245420",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -4829,6 +4895,17 @@
         "comment": ""
     },
     {
+        "authors": "X Zhang",
+        "title": "Smart Sensor and Tracking System for Underground Mining",
+        "venue": "NA",
+        "year": "2016",
+        "url": "https://harvest.usask.ca/bitstream/10388/7304/1/ZHANG-THESIS-2016.pdf",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "B Bruder, D Cristaudo, JA Puleo",
         "title": "Smart surrogate munitions for nearshore unexploded ordnance mobility/burial studies",
         "venue": "IEEE Journal of Oceanic …",
@@ -4853,9 +4930,9 @@
     {
         "authors": "A Farrukh, R West",
         "title": "smartflight: An environmentally-aware adaptive real-time flight management system",
-        "venue": "32nd Euromicro Conference …",
+        "venue": "32nd Euromicro Conference on Real-Time …",
         "year": "2020",
-        "url": "http://dagstuhl.sunsite.rwth-aachen.de/volltexte/2020/12387/",
+        "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ECRTS.2020.24",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -4895,11 +4972,11 @@
         "comment": ""
     },
     {
-        "authors": "M Eisersiö",
-        "title": "Straight from the horse's mouth",
-        "venue": "Acta Universitatis Agriculturae Sueciae",
-        "year": "2023",
-        "url": "https://pub.epsilon.slu.se/id/eprint/32152/contents",
+        "authors": "SPC SPC",
+        "title": "SPC BENCHMARK 2C™(SPC-2C) SPC BENCHMARK 2C/ENERGY™ EXTENSION (SPC-2C/E) OFFICIAL SPECIFICATION",
+        "venue": "NA",
+        "year": "2012",
+        "url": "http://18.217.248.56/sites/default/files/files/specifications/SPC-2C_SPC-2CE_v1.4.pdf",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -4961,17 +5038,6 @@
         "comment": ""
     },
     {
-        "authors": "N DUBBINI",
-        "title": "Study and development of algorithms for home monitoring of the Parkinsonian patient based on wearable sensors",
-        "venue": "NA",
-        "year": "2020",
-        "url": "https://tesi.univpm.it/bitstream/20.500.12075/7989/1/TESI_pdfa.pdf",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
         "authors": "H Sneck, C Gudinas",
         "title": "Submersible Dynamic Structure Sensor",
         "venue": "NA",
@@ -4986,7 +5052,7 @@
         "authors": "M Marano, G Tinkhauser, G Anzini, G Leogrande",
         "title": "Subthalamic beta power and gait in Parkinson's disease during unsupervised remote monitoring",
         "venue": "Parkinsonism & Related …",
-        "year": "2025",
+        "year": "2026",
         "url": "https://www.sciencedirect.com/science/article/pii/S1353802025006443",
         "doi": "NA",
         "product": "NA",
@@ -5020,7 +5086,7 @@
         "title": "Succeeding at Business in Southeast Asia: Common Mistakes Companies Make",
         "venue": "NA",
         "year": "2020",
-        "url": "https://books.google.com/books?hl=en&lr=&id=csTrDwAAQBAJ&oi=fnd&pg=PP1&dq=%22x-io+Technologies%22&ots=dn3WrVRRrd&sig=nKnMUAhel6HSHyukfiC4KfEbtro",
+        "url": "https://books.google.co.uk/books?hl=en&lr=&id=csTrDwAAQBAJ&oi=fnd&pg=PP1&dq=%22x-io+Technologies%22&ots=dn3XxMOOtc&sig=-bhT9Mv1rWs0pP0jUfebPnBFYV0",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -5032,6 +5098,28 @@
         "venue": "NA",
         "year": "NA",
         "url": "https://amslaurea.unibo.it/id/eprint/32126/",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
+        "authors": "F Pinti",
+        "title": "Sviluppo e test di sistemi, algoritmi e metodi per la validazione di smart object in applicazioni illuminotecniche e ambient assisted living",
+        "venue": "NA",
+        "year": "2021",
+        "url": "https://iris.univpm.it/handle/11566/287691",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
+        "authors": "JA Moreno-Pérez, I Ruiz-García, I Navarro-Marchal",
+        "title": "System Based on an Inertial Measurement Unit for Accurate Flight Time Determination in Vertical Jumps",
+        "venue": "Sensors",
+        "year": "2023",
+        "url": "https://www.mdpi.com/1424-8220/23/13/6022",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -5054,17 +5142,6 @@
         "venue": "Proceedings of the 29th Conference on …",
         "year": "2017",
         "url": "https://dl.acm.org/doi/abs/10.1145/3132129.3132131",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
-        "authors": "J Son, H Jang, Y Choi",
-        "title": "Tangible interface for shape modeling by block assembly of wirelessly connected blocks",
-        "venue": "Journal of Computational Design and …",
-        "year": "2019",
-        "url": "https://academic.oup.com/jcde/article-abstract/6/4/542/5732363",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -5291,6 +5368,17 @@
         "comment": ""
     },
     {
+        "authors": "C Hilton, D Potts, K Hawkins, K Halpin",
+        "title": "The Procrustean Body: A Theoretical Analysis of Motion Capture from Critical Disability, Somaesthetic, and Posthuman Perspectives",
+        "venue": "Proceedings of the 28th …",
+        "year": "2026",
+        "url": "https://dl.acm.org/doi/abs/10.1145/3797867.3828976",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "F Michaud, R Pazos, U Lugrís, J Cuadrado",
         "title": "The use of wearable inertial sensors and workplace-based exercises to reduce lateral epicondylitis in the workstation of a textile logistics center",
         "venue": "Sensors",
@@ -5340,17 +5428,6 @@
         "venue": "Drones",
         "year": "2018",
         "url": "https://www.mdpi.com/2504-446X/2/1/6",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
-        "authors": "J Foottit",
-        "title": "TOUCHABLE: ADAPTING A HAPTIC FEEDBACK GLOVE FOR USE IN REHABILITATION CONTEXTS",
-        "venue": "NA",
-        "year": "2016",
-        "url": "https://openrepository.aut.ac.nz/server/api/core/bitstreams/7a0dd694-c02f-4994-ab68-96331302562c/content",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -5434,17 +5511,6 @@
         "comment": ""
     },
     {
-        "authors": "BJ van Beijnum",
-        "title": "Towards Automatic Modeling of Volleyball Players' Behavior for Analysis, Feedback, and Hybrid Training",
-        "venue": "NA",
-        "year": "2020",
-        "url": "https://www.academia.edu/download/88459824/article-10.1123-jmpb.2020-0012.pdf",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
         "authors": "MH Rahmani",
         "title": "Towards context information estimation for wearables using minimal sensors",
         "venue": "NA",
@@ -5489,11 +5555,11 @@
         "comment": ""
     },
     {
-        "authors": "H Sharma",
+        "authors": "L Drukker, H Sharma, R Droste, M Alsharid",
         "title": "Transforming obstetric ultrasound into data science using eye tracking, voice recording, transducer motion and ultrasound video",
         "venue": "Scientific Reports",
-        "year": "NA",
-        "url": "https://www.academia.edu/download/80783459/s41598-021-92829-1.pdf",
+        "year": "2021",
+        "url": "https://www.nature.com/articles/s41598-021-92829-1",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -5648,17 +5714,6 @@
         "venue": "IEEE Transactions on …",
         "year": "2020",
         "url": "https://ieeexplore.ieee.org/abstract/document/9042885/",
-        "doi": "NA",
-        "product": "NA",
-        "tags": [],
-        "comment": ""
-    },
-    {
-        "authors": "V de Vette",
-        "title": "Using the Recovery Phase in Wheelchair Racing to Estimate the Resistance Forces",
-        "venue": "NA",
-        "year": "2023",
-        "url": "https://repository.tudelft.nl/file/File_a281b942-4374-4084-93a8-e62598abffad",
         "doi": "NA",
         "product": "NA",
         "tags": [],
@@ -5962,6 +6017,17 @@
         "comment": ""
     },
     {
+        "authors": "E LEROY",
+        "title": "École polytechnique de Louvain",
+        "venue": "NA",
+        "year": "NA",
+        "url": "https://thesis.dial.uclouvain.be/server/api/core/bitstreams/34a127a2-a013-4249-bad4-8c1a1d7939b4/content",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
         "authors": "ДЕ Чикрин, СВ Голоусов",
         "title": "ИСПОЛЬЗОВАНИЕ ОПТИМИЗАЦИОННОГО ПОДХОДА ДЛЯ АВТОМАТИЗИРОВАННОЙ КАЛИБРОВКИ МИКРОЭЛЕКТРОМЕХАНИЧЕСКОЙ …",
         "venue": "Известия Южного федерального …",
@@ -6000,6 +6066,17 @@
         "venue": "Э 651 Энергетические установки и технологии: науч …",
         "year": "NA",
         "url": "https://lib.sevsu.ru/xmlui/bitstream/handle/123456789/11546/2024%20%D0%A2.10%2C%20%E2%84%962.pdf?sequence=1&isAllowed=y#page=10",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": ""
+    },
+    {
+        "authors": "M Maglov",
+        "title": "“Human vs. Machine” Divide is a False Dichotomy: Interview with Dr. Kelly Snook",
+        "venue": "INSAM Journal of Contemporary Music, Art and …",
+        "year": "2020",
+        "url": "https://www.ceeol.com/search/article-detail?id=901856",
         "doi": "NA",
         "product": "NA",
         "tags": [],

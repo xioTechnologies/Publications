@@ -1098,6 +1098,17 @@
         "comment": "Unlisted product"
     },
     {
+        "authors": "Vihaan Parikh",
+        "title": "Multi Axis Flight Control Software for a Biomimetic Ornithopter in Confined Space Navigation",
+        "venue": "2026 23rd International Conference on Electrical Engineering, Computing Science and Automatic Control (CCE)",
+        "year": "2026",
+        "url": "https://ieeexplore.ieee.org/abstract/document/11734983/",
+        "doi": "https://doi.org/10.1109/CCE72160.2026.11734983",
+        "product": "Algorithm",
+        "tags": [],
+        "comment": "Unlisted product"
+    },
+    {
         "authors": "TA Bracken, MD Naish",
         "title": "Multimodal noncontact tracking of surgical instruments",
         "venue": "2015 IEEE International Conference …",
@@ -1571,6 +1582,17 @@
         "comment": "Unlisted product"
     },
     {
+        "authors": "C Hilton, D Potts, K Hawkins, K Halpin",
+        "title": "The Procrustean Body: A Theoretical Analysis of Motion Capture from Critical Disability, Somaesthetic, and Posthuman Perspectives",
+        "venue": "Proceedings of the 28th …",
+        "year": "2026",
+        "url": "https://dl.acm.org/doi/abs/10.1145/3797867.3828976",
+        "doi": "https://doi.org/10.1145/3797867.3828976",
+        "product": "NA",
+        "tags": [],
+        "comment": "No product"
+    },
+    {
         "authors": "Ş Yılmaz",
         "title": "Thermal imaging based on mechanical vibrations",
         "venue": "NA",
@@ -1784,6 +1806,17 @@
         "product": "NA",
         "tags": [],
         "comment": "Unknown product"
+    },
+    {
+        "authors": "E LEROY",
+        "title": "École polytechnique de Louvain",
+        "venue": "NA",
+        "year": "NA",
+        "url": "https://thesis.dial.uclouvain.be/server/api/core/bitstreams/34a127a2-a013-4249-bad4-8c1a1d7939b4/content",
+        "doi": "NA",
+        "product": "NA",
+        "tags": [],
+        "comment": "Duplicate"
     },
     {
         "authors": "Κ Καΐσης",

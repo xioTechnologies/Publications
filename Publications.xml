@@ -100,7 +100,7 @@
 		</tags>
 	</paper>
 	<paper>
-		<author>M Fiedeń, M Olinski</author>
+		<author>Mateusz Fiedeń and Michał Olinski</author>
 		<title>Comparative Performance of Inertial Sensors for Mobile Robot Stability Monitoring</title>
 		<venue>European Conference on Mechanism Science</venue>
 		<year>2026</year>
@@ -203,6 +203,42 @@
 		<product>x-IMU3</product>
 		<tags>
 			<tag>Sport</tag>
+		</tags>
+	</paper>
+	<paper>
+		<author>Mateusz Fiedeń and Michał Olinski</author>
+		<title>Performance of an Inclinometer for Inertia-Based Robotic Stability Monitoring System Under Cross-Axis Angular Deviations</title>
+		<venue>Sensors</venue>
+		<year>2026</year>
+		<doi>https://doi.org/10.3390/s26216831</doi>
+		<product>NGIMU</product>
+		<tags>
+			<tag>IMU Development</tag>
+			<tag>Robotics</tag>
+		</tags>
+	</paper>
+	<paper>
+		<author>Xinyi Fu, Zhaoyuan Wan, Zhizhang Li, Suiyuan Wang, Te Zhang, Hui Zhang, Longbin Zhang, Xueyu Zhu, and Ruoli Wang</author>
+		<title>Predicting Ground Reaction Forces by LSTM Neural Networks with Multi-modal Data</title>
+		<venue>2026 41st Youth Academic Annual Conference of Chinese Association of Automation (YAC)</venue>
+		<year>2026</year>
+		<doi>https://doi.org/10.1109/YAC71005.2026.11615719</doi>
+		<product>x-IMU3</product>
+		<tags>
+			<tag>Biomechanics</tag>
+			<tag>Gait</tag>
+		</tags>
+	</paper>
+	<paper>
+		<author>Marco Antonio Lira-Zamacona, Alma Delhi De León-Hernández, Carlos Omar López-López, and Adriana Martínez-Hernández</author>
+		<title>Quantitative Gait Analysis Using Inertial Sensors: The Influence of Sensor Configuration on Extracted Gait Parameters</title>
+		<venue>Journal of Functional Morphology and Kinesiology</venue>
+		<year>2026</year>
+		<doi>https://doi.org/10.3390/jfmk11040433</doi>
+		<product>x-IMU</product>
+		<tags>
+			<tag>Gait</tag>
+			<tag>IMU Development</tag>
 		</tags>
 	</paper>
 	<paper>
@@ -2880,6 +2916,19 @@
 		</tags>
 	</paper>
 	<paper>
+		<author>Julien Lebleu, Thierry Gosseye, Christine Detrembleur, Philippe Mahaudens, Olivier Cartiaux, and Massimo Penta</author>
+		<title>Lower Limb Kinematics Using Inertial Sensors during Locomotion: Accuracy and Reproducibility of Joint Angle Calculations with Different Sensor-to-Segment Calibrations</title>
+		<venue>Sensors</venue>
+		<year>2020</year>
+		<doi>https://doi.org/10.3390/s20030715</doi>
+		<product>x-IMU</product>
+		<tags>
+			<tag>Biomechanics</tag>
+			<tag>Gait</tag>
+			<tag>IMU Development</tag>
+		</tags>
+	</paper>
+	<paper>
 		<author>G Coviello, G Avitabile</author>
 		<title>Multiple synchronized inertial measurement unit sensor boards platform for activity monitoring</title>
 		<venue>IEEE Sensors Journal</venue>
@@ -3700,17 +3749,6 @@
 		</tags>
 	</paper>
 	<paper>
-		<author>D Deneire, PY Legros, P Fisette</author>
-		<title>" Identification de la cinématique de la colonne vertébrale sur la base des centrales inertielles IMU</title>
-		<venue>Ecole polytechnique de Louvain</venue>
-		<year>2018</year>
-		<doi>https://hdl.handle.net/2078.2/6256</doi>
-		<product>x-IMU</product>
-		<tags>
-			<tag>Biomechanics</tag>
-		</tags>
-	</paper>
-	<paper>
 		<author>T Haslwanter</author>
 		<title>3D Kinematics</title>
 		<venue>Book, Springer</venue>
@@ -3953,6 +3991,17 @@
 			<tag>Biomechanics</tag>
 			<tag>Gait</tag>
 			<tag>Robotics</tag>
+		</tags>
+	</paper>
+	<paper>
+		<author>Denis Deneire and Pierre-Yves Legros</author>
+		<title>Identification de la cinématique de la colonne vertébrale sur la base des centrales inertielles IMU</title>
+		<venue>Masters Theses, Université catholique de Louvain</venue>
+		<year>2018</year>
+		<doi>https://hdl.handle.net/2078.2/6256</doi>
+		<product>x-IMU</product>
+		<tags>
+			<tag>Biomechanics</tag>
 		</tags>
 	</paper>
 	<paper>
@@ -5273,6 +5322,18 @@
 		</tags>
 	</paper>
 	<paper>
+		<author>Adrien Mixte</author>
+		<title>Projet ibNav: développement d'un prototype de capture de mouvements et de navigation intérieure basé sur l'utilisation de plateformes IMU-MEMS à faible coût</title>
+		<venue>Masters Theses, École de technologie supérieure</venue>
+		<year>2015</year>
+		<doi>https://espace.etsmtl.ca/id/eprint/1510/</doi>
+		<product>x-IMU</product>
+		<tags>
+			<tag>IMU Development</tag>
+			<tag>Navigation</tag>
+		</tags>
+	</paper>
+	<paper>
 		<author>Kriechbaumer, Thomas and Blackburn, Kim and Breckon, Toby P and Hamilton, Oliver and Rivas Casado, Monica</author>
 		<title>Quantitative evaluation of stereo visual odometry for autonomous vessel localisation in inland waterway sensing applications</title>
 		<venue>Sensors 2015, 15, 31869-31887</venue>
@@ -5882,6 +5943,19 @@
 		<tags>
 			<tag>Biomechanics</tag>
 			<tag>IMU Development</tag>
+		</tags>
+	</paper>
+	<paper>
+		<author>Jason Metzger, Murray Snyder, John Burks, and Hyung Kang</author>
+		<title>Measurement of Ship Air Wake Impact on a Remotely Piloted Aerial Vehicle</title>
+		<venue>American Helicopter Society 68th Annual Forum, Fort Worth, TX</venue>
+		<year>2012</year>
+		<doi>https://saemobilus.sae.org/papers/measurement-ship-air-wake-impact-a-remotely-piloted-aerial-vehicle-vfs-f68-000074</doi>
+		<product>x-IMU</product>
+		<tags>
+			<tag>Aerospace</tag>
+			<tag>Marine</tag>
+			<tag>Robotics</tag>
 		</tags>
 	</paper>
 	<paper>

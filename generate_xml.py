@@ -60,8 +60,8 @@ for product, count in sorted(Counter(p.product for p in publications).items(), k
 
 citations = sum(
     (
-        3225,  # Madgwick algorithm: "Estimation of IMU and MARG orientation using a gradient descent algorithm"
-        1474,  # Madgwick algorithm: "An efficient orientation filter for inertial and inertial/magnetic sensor arrays"
+        3229,  # Madgwick algorithm: "Estimation of IMU and MARG orientation using a gradient descent algorithm"
+        1486,  # Madgwick algorithm: "An efficient orientation filter for inertial and inertial/magnetic sensor arrays"
         len([p for p in ignore if p.product == "Algorithm"]),
         len(publications),
     )
