@@ -4,8 +4,8 @@ publications = read_publications("publications.json")
 
 crawl = read_publications("crawl.json")
 
-ignore = read_publications("ignore.json")
+ignored = read_publications("ignored.json")
 
-pending = [p for p in crawl if (p not in publications) and (p not in ignore)]
+pending = [p for p in crawl if (p not in publications) and (p not in ignored)]
 
 write_publications("pending.json", pending)

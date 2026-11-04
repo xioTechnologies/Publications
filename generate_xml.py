@@ -5,7 +5,7 @@ from publication import read_publications
 
 publications = read_publications("publications.json")
 
-ignore = read_publications("ignore.json")
+ignored = read_publications("ignored.json")
 
 for publication in [p for p in publications if publications.count(p) > 1]:
     print(f"Duplicate: {publication.title}")
@@ -22,7 +22,7 @@ for publication in [p for p in publications if p.product not in ["x-IMU", "x-BIM
 for publication in [p for p in publications if len(p.tags) == 0]:
     print(f"No tags: {publication.title}")
 
-for publication in [p for p in ignore if p.reason == ""]:
+for publication in [p for p in ignored if p.reason == ""]:
     print(f"No reason: {publication.title}")
 
 publications = sorted(publications, key=lambda publication: (-int(publication.year), publication.title.lower()))
@@ -62,7 +62,7 @@ citations = sum(
     (
         3229,  # Madgwick algorithm: "Estimation of IMU and MARG orientation using a gradient descent algorithm"
         1486,  # Madgwick algorithm: "An efficient orientation filter for inertial and inertial/magnetic sensor arrays"
-        len([p for p in ignore if p.product == "Algorithm"]),
+        len([p for p in ignored if p.product == "Algorithm"]),
         len(publications),
     )
 )
