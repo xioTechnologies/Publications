@@ -6,7 +6,7 @@
 2. Run **crawl_txt_to_json.py**
 3. Run **sort_json.py**
 4. Run **generate_pending.py**
-5. Review each publication in **pending.json** and move it to either **ignore.json** or **publications.json**. Add the missing `product`, `doi`, and `tags` values for each publication moved to **publications.json**. Use `comment` to record the reason for a publication being ignored. Run **sort_json.py** as required to maintain ordering.
+5. Review each publication in **pending.json** and move it to either **ignore.json** or **publications.json**. Add the missing `product`, `doi`, and `tags` values for each publication moved to **publications.json**. Use `reason` to record why a publication is ignored. Run **sort_json.py** as required to maintain ordering.
 6. Update the Madgwick algorithm citation counts in `citations` in **generate_xml.py** to the [latest values shown in Google Scholar](https://scholar.google.com/citations?user=pVoC0_cAAAAJ)
 7. Run **generate_xml.py**
 

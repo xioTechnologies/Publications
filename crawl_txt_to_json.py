@@ -15,7 +15,7 @@ publications = [
         doi="NA",
         product="NA",
         tags=[],
-        comment="",
+        reason="",
     )
     for dictionary in dictionaries
     if "pub_url" in dictionary

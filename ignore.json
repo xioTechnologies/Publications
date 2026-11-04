@@ -8,7 +8,7 @@
         "doi": "https://doi.org/10.36227/techrxiv.176101032.28811178/v1",
         "product": "NGIMU",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "T Wada, M Mizutani, J Lee, D Rowlands, D James",
@@ -19,7 +19,7 @@
         "doi": "https://doi.org/10.3390/proceedings2060292",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "M Wiser, L A'Hearn, C Tamayo, L Kelly",
@@ -30,7 +30,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "Z Huang, Z Huang, Y Su, G Bi, W Li, X Liu",
@@ -41,7 +41,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "A Muccichini, D Camponeschi, P Pennestrì, A Neri",
@@ -52,7 +52,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "Y Wang",
@@ -63,7 +63,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "Z Salimi, MW Ferguson-Pell",
@@ -74,7 +74,7 @@
         "doi": "https://doi.org/10.1115/IMECE2013-65210",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "K Song, JR Baxter",
@@ -85,7 +85,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "JL García-Soidán, R Leirós-Rodríguez, V Romo-Pérez",
@@ -98,7 +98,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "T Alhersh, S Brahim Belhaouari",
@@ -109,7 +109,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "VVM Kumari",
@@ -120,7 +120,7 @@
         "doi": "https://doi.org/10.54660/.IJMRGE.2024.5.4.1410-1420",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "RMS Anacleto",
@@ -131,7 +131,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "Dubois, Emmanuel, Mathieu Raynal, and Marcos Serrano",
@@ -144,7 +144,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "JM Fakhri, W Hingston",
@@ -155,7 +155,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "A Sandru, S Rabizade",
@@ -166,7 +166,7 @@
         "doi": "NA",
         "product": "x-IMU3",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "P Pierleoni, A Belli, F Pinti, M Paoletti",
@@ -177,7 +177,7 @@
         "doi": "NA",
         "product": "NGIMU",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "HS Lee, H Ryu, SU Lee, J Cho, S You, JH Park",
@@ -188,7 +188,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "P Kolok, J Šumský, M Chochul",
@@ -199,7 +199,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "P Honkyš",
@@ -210,7 +210,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "Y Weizman, L Bäumker, FK Fuss",
@@ -221,7 +221,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "D Sanchez-Martinez, CA Jara",
@@ -232,7 +232,7 @@
         "doi": "https://doi.org/10.1007/978-3-031-21062-4_49",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "TA Swain, MA McNarry, S Manzano-Carrasco",
@@ -243,7 +243,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "O Postolache, JMD Pereira, M Ribeiro",
@@ -254,7 +254,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "M Goetschalckx, P Feys, E Rameckers, B Moens",
@@ -265,7 +265,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "SE Green-Mateu, J Tallamy, K Hutchins",
@@ -276,7 +276,7 @@
         "doi": "NA",
         "product": "x-IMU3",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "N Hankov, M Caban, R Demesmaeker, M Roulet",
@@ -287,7 +287,7 @@
         "doi": "https://doi.org/10.1126/scirobotics.adn5564",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "SA Mirazimzadeh",
@@ -301,7 +301,7 @@
             "HCI",
             "Music & Arts"
         ],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "K Song, JR Baxter",
@@ -312,7 +312,7 @@
         "doi": "https://doi.org/10.1101/2025.10.20.25338317",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "S Lee, H Lee, J Lee, H Ryu, IY Kim, J Kim",
@@ -323,7 +323,7 @@
         "doi": "https://doi.org/10.3390/s20216313",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "R Dominguez, M Post, A Fabisch",
@@ -334,7 +334,7 @@
         "doi": "https://doi.org/10.1177/1729881420911767",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "J Mendoza-Choquemamani",
@@ -345,7 +345,7 @@
         "doi": "https://doi.org/10.1109/INCAS53599.2021.9666920",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "CC Gaviria Castro, JJ Mosquera Perea",
@@ -356,7 +356,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Wrong company"
+        "reason": "Wrong company"
     },
     {
         "authors": "XZ Zheng, S Watanabe",
@@ -367,7 +367,7 @@
         "doi": "https://doi.org/10.1109/ICInfA.2018.8812325",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "E Moreau, B Herman, P Chatelain",
@@ -378,7 +378,7 @@
         "doi": "http://hdl.handle.net/2078.1/293471",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "JB Milam",
@@ -389,7 +389,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "S Bernasconi, GM Oriolo, G Farina",
@@ -400,7 +400,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "IR van de Molengraft, IR Beumer",
@@ -411,7 +411,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "S Firlej",
@@ -422,7 +422,7 @@
         "doi": "https://doi.org/10.7494/automat.2015.19.2.63",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "A Chakraborty",
@@ -433,7 +433,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "N Pupic",
@@ -444,7 +444,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "EB Guimarães, GP Ribeiro",
@@ -455,7 +455,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "J Lee, CH Bae, A Jang, S Yang",
@@ -466,7 +466,7 @@
         "doi": "https://doi.org/10.5535/arm.2020.44.1.48",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "D Comotti, M Ermidoro, M Galizzi, A Vitali",
@@ -477,7 +477,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "J Park, J Kim",
@@ -488,7 +488,7 @@
         "doi": "NA",
         "product": "Serial oscilloscope",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "KH Lee, SI Kang, JS Cho, DH Lim",
@@ -499,7 +499,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "JD Quinche Guerra",
@@ -510,7 +510,7 @@
         "doi": "https://repositorio.escuelaing.edu.co/handle/001/943",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "FR Jenssen",
@@ -521,7 +521,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "J Storms, D Tilbury",
@@ -532,7 +532,7 @@
         "doi": "https://doi.org/10.1115/1.4033841",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "RM Daly, J Gianoudis, B De Ross",
@@ -543,7 +543,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "B Mechtley, J Stein, T Ingalls, SX Wei, C Roberts",
@@ -554,7 +554,7 @@
         "doi": "https://doi.org/10.1201/9781003340003",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "AF de Sá Resende",
@@ -565,7 +565,7 @@
         "doi": "https://hdl.handle.net/1822/82523",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "J García Liñeira",
@@ -576,7 +576,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "J Gustafsson Häll",
@@ -587,7 +587,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "YS Cho, SH Jang, JS Cho, MJ Kim",
@@ -598,7 +598,7 @@
         "doi": "https://doi.org/10.5535/arm.2018.42.6.872",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "Pedro Valadão, Harri Piitulainen, Eero A. Haapala, Tiina Parviainen, Janne Avela & Taija Finni",
@@ -609,7 +609,7 @@
         "doi": "https://doi.org/10.1186/s13102-021-00242-y",
         "product": "NGIMU",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "P Valadão, H Piitulainen, EA Haapala",
@@ -620,7 +620,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "D Cristaudo",
@@ -631,7 +631,7 @@
         "doi": "https://udspace.udel.edu/handle/19716/31454",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "YG Kim, S Kim, JH Park, S Yang, M Jang, YJ Yun",
@@ -642,7 +642,7 @@
         "doi": "https://doi.org/10.3390/s24144504",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "L Dumbell, L Rowe, J Douglas",
@@ -653,7 +653,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "M Hamdaoui",
@@ -664,7 +664,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "A Farrukh, R West",
@@ -675,7 +675,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "N OKKALIDIS",
@@ -686,7 +686,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "CS Jao",
@@ -697,7 +697,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "C Coopmans, M Podhradsky",
@@ -708,7 +708,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "H Piitulainen, JP Kulmala, H Mäenpää",
@@ -719,7 +719,7 @@
         "doi": "NA",
         "product": "NGIMU",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "A Mohamed, P Sujeet, V Ullas",
@@ -730,7 +730,7 @@
         "doi": "https://urn.kb.se/resolve?urn=urn%3Anbn%3Ase%3Auu%3Adiva-428743",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "A Habel, I Snegirev, E Semenyakina",
@@ -741,7 +741,7 @@
         "doi": "https://doi.org/10.48550/arXiv.2601.15775",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "JI Dominguez Medrano",
@@ -752,7 +752,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "CEI Westling, JH Guppy, J Bush, J Barth, C Herberz",
@@ -763,7 +763,7 @@
         "doi": "NA",
         "product": "x-IMU",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "JL Ma",
@@ -774,7 +774,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "L Xie, J Tian, G Ding, Q Zhao",
@@ -785,7 +785,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "C Papathanasis",
@@ -796,7 +796,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "J Bogaert",
@@ -807,7 +807,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "C Yang",
@@ -818,7 +818,7 @@
         "doi": "NA",
         "product": "x-IMU",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "F LESSAGE",
@@ -829,7 +829,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "DG Borrás",
@@ -840,7 +840,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "P Boţek, A Mudrikova",
@@ -851,7 +851,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "C Charsmar-Etor",
@@ -862,7 +862,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "B des Bouvrie",
@@ -873,7 +873,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "B Fan, Q Li, T Liu",
@@ -884,7 +884,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "NMF Ribeiro",
@@ -895,7 +895,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "Y Izutsu, N Komuro",
@@ -906,7 +906,7 @@
         "doi": "https://doi.org/10.3390/app15031195",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "NF Ribeiro, CP Santos",
@@ -917,7 +917,7 @@
         "doi": "https://doi.org/10.1109/ENBENG.2017.7889458",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "A Ibrahim, D Doy, C Loureiro, E Pignat",
@@ -928,7 +928,7 @@
         "doi": "https://doi.org/10.1109/BIOCAS.2017.8325108",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "B Fan, L Zhang, S Cai, M Du, T Liu, Q Li, P Shull",
@@ -939,7 +939,7 @@
         "doi": "https://doi.org/10.3390/s25071976",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "S Context-Aware, I WSN",
@@ -950,7 +950,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Not a publication"
+        "reason": "Not a publication"
     },
     {
         "authors": "D Bilic, T Uzunovic, E Golubovic",
@@ -961,7 +961,7 @@
         "doi": "https://doi.org/10.1109/ICAT.2017.8171641",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "C Brighton, E Olsen, T Pfau",
@@ -974,7 +974,7 @@
         "tags": [
             "Equine"
         ],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "F Haider, FA Salim, SBY Tasdemir, V Naghashi",
@@ -985,7 +985,7 @@
         "doi": "https://doi.org/10.1145/3351529.3360651",
         "product": "NGIMU",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "G Tomasch, K Winer",
@@ -996,7 +996,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "J Cappelle, L Monteyne, J Van Mulders, S Goossens",
@@ -1007,7 +1007,7 @@
         "doi": "https://doi.org/10.3390/s20216362",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "B Nagy, J Botzheim, P Korondi",
@@ -1018,7 +1018,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "M Muraccini, AL Mangia, M Lannocca, A Cappello",
@@ -1029,7 +1029,7 @@
         "doi": "https://doi.org/10.3390/s19020280",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "B Schmeier, JP Kopetz, B Kordts",
@@ -1040,7 +1040,7 @@
         "doi": "https://doi.org/10.1145/3460881.3460935",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "A Ichkov, I Gehring, P Mähönen, L Simić",
@@ -1051,7 +1051,7 @@
         "doi": "https://doi.org/10.1145/3477081.3481672",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "ACB Miranda",
@@ -1062,7 +1062,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "J Storms",
@@ -1073,7 +1073,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "GJ Rodríguez Jordán",
@@ -1084,7 +1084,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "H Charte García",
@@ -1095,7 +1095,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "Vihaan Parikh",
@@ -1106,7 +1106,7 @@
         "doi": "https://doi.org/10.1109/CCE72160.2026.11734983",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "TA Bracken, MD Naish",
@@ -1117,7 +1117,7 @@
         "doi": "https://doi.org/10.1109/ICRA.2015.7139856",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "D Comotti, M Galizzi, A Vitali",
@@ -1128,7 +1128,7 @@
         "doi": "https://doi.org/10.1109/ISISS.2014.6782521",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "D Weber, C Gühmann, T Seel",
@@ -1139,7 +1139,7 @@
         "doi": "https://doi.org/10.23919/FUSION45008.2020.9190634",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "T Forsberg, N Grip, N Sabourova",
@@ -1150,7 +1150,7 @@
         "doi": "https://doi.org/10.1088/0957-0233/24/3/035002",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "T Forsberg, N Grip, N Sabourova",
@@ -1161,7 +1161,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "K František",
@@ -1172,7 +1172,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "M Syrový",
@@ -1183,7 +1183,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "S Marek",
@@ -1194,7 +1194,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "A Lavrinec, O Orozovic, K Williams, MG Jones",
@@ -1205,7 +1205,7 @@
         "doi": "https://doi.org/10.1016/j.powtec.2018.11.039",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "P Georgiadis, M Hasenjäger, D Voudouris, C Wiebel",
@@ -1216,7 +1216,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "M Hasenjäger, CB Wiebel-Herboth",
@@ -1227,7 +1227,7 @@
         "doi": "https://doi.org/10.1371/journal.pone.0334093",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "H Razavi, H Salarieh, A Alasty",
@@ -1238,7 +1238,7 @@
         "doi": "https://doi.org/10.1177/0954410019861778",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "K Kim, CW Park",
@@ -1249,7 +1249,7 @@
         "doi": "https://doi.org/10.5369/JSST.2018.27.2.86",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "S Abbas, N Ali, M Mudasir",
@@ -1260,7 +1260,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "A Persson",
@@ -1271,7 +1271,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "R Nordlander",
@@ -1282,7 +1282,7 @@
         "doi": "https://urn.kb.se/resolve?urn=urn%3Anbn%3Ase%3Altu%3Adiva-70653",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "H Charte",
@@ -1293,7 +1293,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "J Hoffman",
@@ -1304,7 +1304,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "J Rummells",
@@ -1315,7 +1315,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "ER Brooks, AC Benson, AS Fox, LM Bruce",
@@ -1326,7 +1326,7 @@
         "doi": "NA",
         "product": "NGIMU",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "MB Del Rosario, NH Lovell",
@@ -1337,7 +1337,7 @@
         "doi": "https://doi.org/10.1109/JSEN.2016.2574124",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "A Shrestha",
@@ -1348,7 +1348,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "P Hunter",
@@ -1359,7 +1359,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Wrong company"
+        "reason": "Wrong company"
     },
     {
         "authors": "V Savolainen",
@@ -1370,7 +1370,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "S i Audiodesign, JH Andersen",
@@ -1381,7 +1381,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "DP Rodríguez",
@@ -1392,7 +1392,7 @@
         "doi": "NA",
         "product": "x-IMU3",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "SW Kresie, DA Hawkins",
@@ -1403,7 +1403,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "RS Maior, SB Ostlund, V Costa",
@@ -1414,7 +1414,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "CR Suárez Suárez, CA Balaguera Moreno",
@@ -1425,7 +1425,7 @@
         "doi": "https://hdl.handle.net/11371/8396",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "D Weber, C Gühmann, T Seel",
@@ -1436,7 +1436,7 @@
         "doi": "https://doi.org/10.3390/ai2030028",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "D Weber, C Gühmann, T Seel",
@@ -1447,7 +1447,7 @@
         "doi": "https://doi.org/10.3390/ai2030028",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "P Sauer, B Lubiatowski, S Chorodeński",
@@ -1458,7 +1458,7 @@
         "doi": "https://doi.org/10.1109/RoMoCo.2019.8787371",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "S Muzaffar, IM Elfadel",
@@ -1469,7 +1469,7 @@
         "doi": "https://doi.org/10.1109/JSEN.2020.2994129",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "X Zhang",
@@ -1480,7 +1480,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "K Jeulink",
@@ -1491,7 +1491,7 @@
         "doi": "NA",
         "product": "NGIMU",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "A Farrukh, R West",
@@ -1502,7 +1502,7 @@
         "doi": "https://doi.org/10.4230/LIPIcs.ECRTS.2020.24",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "JPD de Matos Gomes",
@@ -1513,7 +1513,7 @@
         "doi": "https://hdl.handle.net/10216/132954",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "G Spreitzer, I Schalko, RM Boes",
@@ -1524,7 +1524,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "SPC SPC",
@@ -1535,7 +1535,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Wrong company"
+        "reason": "Wrong company"
     },
     {
         "authors": "M Fišerová",
@@ -1546,7 +1546,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "E Moraczewski",
@@ -1557,7 +1557,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Wrong company"
+        "reason": "Wrong company"
     },
     {
         "authors": "A Dal Pozzo",
@@ -1568,7 +1568,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "JB Dost, O Gronz, MC Casper",
@@ -1579,7 +1579,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "C Hilton, D Potts, K Hawkins, K Halpin",
@@ -1590,7 +1590,7 @@
         "doi": "https://doi.org/10.1145/3797867.3828976",
         "product": "NA",
         "tags": [],
-        "comment": "No product"
+        "reason": "No product"
     },
     {
         "authors": "Ş Yılmaz",
@@ -1601,7 +1601,7 @@
         "doi": "https://hdl.handle.net/11511/99434",
         "product": "Serial oscilloscope",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "JCK Chow, JD Hol, H Luinge",
@@ -1612,7 +1612,7 @@
         "doi": "https://doi.org/10.3390/drones2010006",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "J Foottit",
@@ -1623,7 +1623,7 @@
         "doi": "https://hdl.handle.net/10292/10057",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "K Brzostowski",
@@ -1634,7 +1634,7 @@
         "doi": "https://doi.org/10.1109/TIM.2018.2800198",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "K Wikholm, E Solberg",
@@ -1645,7 +1645,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "P Marantos, Y Koveos",
@@ -1656,7 +1656,7 @@
         "doi": "https://doi.org/10.1109/TCST.2015.2480012",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "B Zeybekoglu",
@@ -1667,7 +1667,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "SM Brice, M Hurley, EJ Phillips",
@@ -1678,7 +1678,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "LT Gaathaug Olafsen",
@@ -1693,7 +1693,7 @@
             "Equine",
             "Biomechanics"
         ],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "S Jónsdóttir",
@@ -1704,7 +1704,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "P Pierleoni, A Belli, L Palma, M Mercuri",
@@ -1715,7 +1715,7 @@
         "doi": "https://doi.org/10.1109/ISSI47111.2019.9043647",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "AM Almansour",
@@ -1726,7 +1726,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "Y Zhuang, Y Wang, X Yang, T Ma",
@@ -1737,7 +1737,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "T Li, H Yu",
@@ -1748,7 +1748,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "LJ Rietveld",
@@ -1759,7 +1759,7 @@
         "doi": "NA",
         "product": "x-IMU3",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "M Szabó",
@@ -1770,7 +1770,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "P Sauer, P Szulczyński, B Lubiatowski",
@@ -1781,7 +1781,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "B Said",
@@ -1794,7 +1794,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "R Hraško",
@@ -1805,7 +1805,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "E LEROY",
@@ -1816,7 +1816,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Duplicate"
+        "reason": "Duplicate"
     },
     {
         "authors": "Κ Καΐσης",
@@ -1827,7 +1827,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "ДЕ Чикрин, СВ Голоусов",
@@ -1838,7 +1838,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "ЕЮ Белова",
@@ -1849,7 +1849,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Wrong company"
+        "reason": "Wrong company"
     },
     {
         "authors": "П Божек, Р Зелник",
@@ -1860,7 +1860,7 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     },
     {
         "authors": "M Maglov",
@@ -1871,7 +1871,7 @@
         "doi": "NA",
         "product": "MiMU Gloves",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "中洲俊信， 池司， 山内康晋， 斉藤孝浩",
@@ -1882,7 +1882,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "村田和隆， 市谷浩一郎， 前田正登",
@@ -1893,7 +1893,7 @@
         "doi": "https://doi.org/10.14859/jjtehpe.HPM202308",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "村田和隆， 前田正登",
@@ -1904,7 +1904,7 @@
         "doi": "https://doi.org/10.1299/jsmeshd.2021.C-10-1",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "이기혁， 강신일， 조재성， 임도형",
@@ -1915,7 +1915,7 @@
         "doi": "NA",
         "product": "Algorithm",
         "tags": [],
-        "comment": "Unlisted product"
+        "reason": "Unlisted product"
     },
     {
         "authors": "HC Hwang, SH Eom, DK Lee, EH Lee",
@@ -1926,6 +1926,6 @@
         "doi": "NA",
         "product": "NA",
         "tags": [],
-        "comment": "Unknown product"
+        "reason": "Unknown product"
     }
 ]

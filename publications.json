@@ -10,7 +10,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Ahmadi, F Destelle, L Unzueta",
@@ -24,7 +24,7 @@
             "Gait",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T Haslwanter",
@@ -37,7 +37,7 @@
         "tags": [
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "FA Neylon, A Thompson, R Kalvakota",
@@ -52,7 +52,7 @@
             "Robotics",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Sara García-de-Villa, Ana Jiménez-Martín & Juan Jesús García-Domínguez",
@@ -65,7 +65,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Paola Pierleoni, Federica Pinti, Alberto Belli, Lorenzo Palma",
@@ -78,7 +78,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Emanuele Bianchi, Elena Bardi, Francesco Braghin, Emilia Ambrosini, Loris Roveda, Marta Gandolla",
@@ -93,7 +93,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Arriaga, Aldo G., Marcos Arroyo, Ignacio Alvarez, and Norma Pérez",
@@ -107,7 +107,7 @@
             "Marine",
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "N Bai, Y Tian, Y Liu, Z Yuan, Z Xiao, J Zhou",
@@ -120,7 +120,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "W Koperska, P Stefaniak, A Skoczylas, M Stachowiak",
@@ -133,7 +133,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Lu, Wenjun, Hans-Martin Heyn, Raed Lubbad, and Sveinung Løset",
@@ -146,7 +146,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Ziad Salem, Andreas Peter Weiss, Franz Peter Wenzl",
@@ -160,7 +160,7 @@
             "Navigation",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "G Sharifinajafabadi, J González García",
@@ -173,7 +173,7 @@
         "tags": [
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Amiri, Shahram, David R. Wilson, Bassam A. Masri, and Carolyn Anglin",
@@ -186,7 +186,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Wodecki, P Dąbek, P Krot, A Wróblewski, R Zimroz",
@@ -199,7 +199,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Forsberg",
@@ -213,7 +213,7 @@
             "Gait",
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "C Vandamme",
@@ -226,7 +226,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Milella, Annalisa, Giulio Reina, and Michael Nielsen",
@@ -240,7 +240,7 @@
             "Robotics",
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Michailidis, Tychonas and Polydorou, Doros and Bullock, Jamie",
@@ -253,7 +253,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MA Caruso, G Corvini",
@@ -266,7 +266,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Hamzah, YP Pranoto, JM Choi",
@@ -279,7 +279,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Wróblewski, A Banasiewicz, P Krot, P Trybała",
@@ -294,7 +294,7 @@
             "Aerospace",
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "P Willemse",
@@ -309,7 +309,7 @@
             "Parasport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "X He, A Farajidavar",
@@ -322,7 +322,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "TH Nown, MA Grealy, I Andonovic, A Kerr, C Tachtatzis",
@@ -335,7 +335,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Oetgen, Matthew E. and Litrenta, Jody and Koutenaei, Bamshad Azizi and Cleary, Kevin R.",
@@ -348,7 +348,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Ferguson, Jamie and Paul, Lorna and Brewster, Stephen",
@@ -361,7 +361,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Su-Hong Eom and Sun-Jong Na and Sang-Hyun Lee and Se-Hoon Park and Eung-Hyuk Lee",
@@ -377,7 +377,7 @@
             "Robotics",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A. Orth, P. Kwiatkowski and N. Pohl",
@@ -391,7 +391,7 @@
             "Rehabilitation",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Lin, Yu-Chen and Chou, Nai-Kuan and Lin, Guan-You and Li, Meng-Han and Lin, Yuan-Hsiang",
@@ -404,7 +404,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "FB Klein, Z Wan, H Wang, R Wang",
@@ -417,7 +417,7 @@
         "tags": [
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Marie Eisersiö and Jenny Yngvesson and Anna Byström and Paolo Baragli and Agneta Egenvall",
@@ -431,7 +431,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Li, Xin and Wang, Yan and Khoshelham, Kourosh",
@@ -445,7 +445,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Ghobadi, Mostafa, and Ehsan T. Esfahani",
@@ -459,7 +459,7 @@
             "Gait",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "F Salim, F Haider, SBY Tasdemir, V Naghashi",
@@ -473,7 +473,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "P Pierleoni, S Raggiunto, A Belli, M Paniccia",
@@ -486,7 +486,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Ziad Salem, Andreas Peter Weiss, Franz Peter Wenzl",
@@ -499,7 +499,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Guehl, Dominique, Ijspeert, Auke, Capogrosso, Marco, Squair, Jordan W., Asboth, Leonie, Starr, Philip A., Wang, Doris D., Lacour, Stéphanie P., Micera, Silvestro, Qin, Chuan, Bloch, Jocelyne, Bezard, Erwan, Courtine, G.",
@@ -514,7 +514,7 @@
             "Rehabilitation",
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Y Ding, Y Kim, H Kim",
@@ -528,7 +528,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "F Haider, FA Salim, DBW Postma",
@@ -542,7 +542,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Giuseppe Coviello, Gianfranco Avitabile and Antonello Florio",
@@ -556,7 +556,7 @@
             "IMU Development",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Camurri, Antonio, Corrado Canepa, Nicola Ferrari, Maurizio Mancini, Radoslaw Niewiadomski, Stefano Piana, Gualtiero Volpe, Jean-Marc Matos, Pablo Palacio, and Muriel Romero",
@@ -569,7 +569,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Dumbell, Lucy, Chloe Lemon, and Jane Williams",
@@ -583,7 +583,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "AD Williams, AH Vette",
@@ -596,7 +596,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "D Rodríguez-Martín, C Pérez-López, A Samà, A Català",
@@ -610,7 +610,7 @@
             "Gait",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "DM Rodríguez Martín, C Pérez López",
@@ -624,7 +624,7 @@
             "Gait",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Tsaknaki, Vasiliki and Elblaus, Ludvig",
@@ -637,7 +637,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Niveditha Muthukrishnan",
@@ -651,7 +651,7 @@
             "Gait",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "N Muthukrishnan, JJ Abbas, N Krishnamurthi",
@@ -665,7 +665,7 @@
             "Gait",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "F Höflinger, J Müller, R Zhang",
@@ -678,7 +678,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "García-Soidán, J.L.; Leirós-Rodríguez, R.; Romo-Pérez, V.; García-Liñeira, J.",
@@ -691,7 +691,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "D Rode, A Ceccarelli, A Esser, P Wolf",
@@ -705,7 +705,7 @@
             "Rehabilitation",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Kandalam, MA Reuter, M Stelter, A Richter, C Kupsch",
@@ -718,7 +718,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T Kriechbaumer, K Blackburn, N Everard",
@@ -731,7 +731,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Rantanen, Taina and Saajanaho, Milla and Karavirta, Laura and Siltanen, Sini and Rantakokko, Merja and Viljanen, Anne and Rantalainen, Timo and Pynnönen, Katja and Karvonen, Anu and Lisko, Inna and others",
@@ -744,7 +744,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A. Gentry, W. Mongan, B. Lee, O. Montgomery and K. Dandekar",
@@ -758,7 +758,7 @@
             "Medical",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Rowald, A., Komi, S., Demesmaeker, R. et al.",
@@ -773,7 +773,7 @@
             "Rehabilitation",
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Soumyo Dutta, Christopher D. Karlgaard, Ashley M. Korzun, Justin S. Green, Jake A. Tynis, Joseph D. Williams, Bryan Yount, Alan M. Cassell and Paul F. Wercinski",
@@ -786,7 +786,7 @@
         "tags": [
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "P Kalyani, AA Espinoza, RG Longoria",
@@ -801,7 +801,7 @@
             "Activity Monitoring",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "D De Coeyer, A Legrand, R Ronsse",
@@ -817,7 +817,7 @@
             "Robotics",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Virginie Otlet and Renaud Ronsse",
@@ -832,7 +832,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Alan Cassell, Paul Wercinski, Brandon Smith, Bryan Yount, Owen Nishioka and Carl Kruger",
@@ -845,7 +845,7 @@
         "tags": [
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Michailidis, Tychonas, and Jason Hockman",
@@ -858,7 +858,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T Michailidis, J Hockman",
@@ -871,7 +871,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "V Huttunen",
@@ -884,7 +884,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Julia Jaatela, Timo Nurmi, Jaakko Vallinoja, Helena Mäenpää, Viljami Sairanen & Harri Piitulainen",
@@ -897,7 +897,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Fan, Bingfei and Li, Qingguo and Wang, Chao and Liu, Tao",
@@ -910,7 +910,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "L. Huang and Y. Liu",
@@ -924,7 +924,7 @@
             "Gait",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Sandru, S Rabizade",
@@ -937,7 +937,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "SOH Madgwick, S Wilson, R Turk",
@@ -951,7 +951,7 @@
             "IMU Development",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Wang, Jian and Hu, Andong and Li, Xin and Wang, Yan",
@@ -965,7 +965,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Yushuai Zhang, Jianxin Guo, Feng Wang, Rui Zhu, and Liping Wang",
@@ -979,7 +979,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Williams, Andrew D., Animesh Kumawat, Kshitij Agarwal, Quinn A. Boser, Hossein Rouhani, and Albert H. Vette",
@@ -992,7 +992,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Girard, Celine",
@@ -1005,7 +1005,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Fuengfa Khobkhun",
@@ -1018,7 +1018,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Paola Pierleoni, Alberto Belli, Federica Pinti, Michele Paoletti, Sara Raggiunto & Lorenzo Palma",
@@ -1031,7 +1031,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Jolanta Marszałek, Andrzej Kosmol, Natalia Morgulec-Adamowicz, Anna Mróz, Karol Gryko, Aija Klavina, Kestutis Skucas, José A. Navia and Bartosz Molik",
@@ -1045,7 +1045,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A SANTONI",
@@ -1059,7 +1059,7 @@
             "IMU Development",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "FPIO CECCA",
@@ -1072,7 +1072,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Wolff, Marion, Patxi Berard, Chloé Morel, Sébastien Ibarboure, and Régis Mollard",
@@ -1085,7 +1085,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Pivarčiová, Elena, Pavol Božek, Yuri Turygin, Ivan Zajačko, Aleksey Shchenyatsky, Štefan Václav, Miroslav Císar, and Boris Gemela",
@@ -1099,7 +1099,7 @@
             "Robotics",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Junyoung Kima, Sunho Changa, Eunsang Lee",
@@ -1112,7 +1112,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Nishitani, Ryo and Kitawaki, Tomoki",
@@ -1126,7 +1126,7 @@
             "Sport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Leroy, Eve",
@@ -1139,7 +1139,7 @@
         "tags": [
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "C Blackwell",
@@ -1155,7 +1155,7 @@
             "HCI",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Chen, Po-Shao",
@@ -1168,7 +1168,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Y Weizman, L Bäumker, FK Fuss",
@@ -1182,7 +1182,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "P Stefaniak, W Koperska, A Skoczylas, M Stachowiak",
@@ -1195,7 +1195,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Daniel Roggen",
@@ -1209,7 +1209,7 @@
             "IMU Development",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Visi, Federico, Theodoros Georgiou, Simon Holland, Ornella Pinzone, Glenis Donaldson, and Josie Tetley",
@@ -1223,7 +1223,7 @@
             "Gait",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "N Mårten",
@@ -1237,7 +1237,7 @@
             "Gait",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M. Merad and E. de Montalivet and M. Legrand and E. Mastinu and M. Ortiz-Catalan and A. Touillet and N. Martinet and J. Paysant and A. Roby-Brami and N. Jarrassé",
@@ -1252,7 +1252,7 @@
             "Robotics",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Gill, Mark",
@@ -1266,7 +1266,7 @@
             "HCI",
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Vos, J Roufs",
@@ -1279,7 +1279,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Goetschalckx, P Feys, E Rameckers, B Moens",
@@ -1292,7 +1292,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Goetschalckx, P Feys, E Rameckers",
@@ -1305,7 +1305,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "SE Green-Mateu, J Tallamy, K Hutchins",
@@ -1319,7 +1319,7 @@
             "HCI",
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "I DE THYSEBAERT, R RONSSE, A JANKOVSKI",
@@ -1334,7 +1334,7 @@
             "Rehabilitation",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "I de Thysebaert, R Ronsse, A Jankovski",
@@ -1349,7 +1349,7 @@
             "Rehabilitation",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Duprez, Guillaume",
@@ -1364,7 +1364,7 @@
             "Rehabilitation",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Ahmadi, Amin and Richter, Chris and O'Connor, Noel E and Moran, Kieran",
@@ -1378,7 +1378,7 @@
             "Gait",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "SA Mirazimzadeh, V McArthur",
@@ -1392,7 +1392,7 @@
             "HCI",
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Richard Droste, Lior Drukker, Aris T. Papageorghiou, J. Alison Noble",
@@ -1405,7 +1405,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Peters, Christian and Hermann, Thomas and Wachsmuth, Sven and Hoey, Jesse",
@@ -1420,7 +1420,7 @@
             "HCI",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Villalba-Meneses, Fernando and Guevara, Cesar and Velásquez-López, Paolo A. and Arias-Serrano, Isaac and Guerrero-Ligña, Stephanie A. and Valencia-Cevallos, Camila M. and Almeida-Galárraga, Diego and Cadena-Morejón, Carolina and Marín, Javier and Marín, José J.",
@@ -1434,7 +1434,7 @@
             "Rehabilitation",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "F Khobkhun, M Hollands, J Tretriluxana",
@@ -1448,7 +1448,7 @@
             "Gait",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "R Chandrasiri, N Abhayasinghe",
@@ -1462,7 +1462,7 @@
             "Gait",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "B Fan, Q Li, C Wang, T Liu",
@@ -1476,7 +1476,7 @@
             "IMU Development",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "F Khobkhun, MA Hollands, J Richards, A Ajjimaporn",
@@ -1490,7 +1490,7 @@
             "Gait",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Merad, ET De Montalivet, A Touillet",
@@ -1505,7 +1505,7 @@
             "Robotics",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "C Preckler Clemente",
@@ -1519,7 +1519,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "C PORFIDI",
@@ -1533,7 +1533,7 @@
             "Gait",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Yu, J Dean, G Lv",
@@ -1548,7 +1548,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Yu, N Krishnan, J Dean, G Lv",
@@ -1563,7 +1563,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Roudaut, Anne, Rebecca Reed, Tianbo Hao, and Sriram Subramanian",
@@ -1576,7 +1576,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "C. Crema, A. Depari, A. Flammini, E. Sisinni, T. Haslwanter, S. Salzmann",
@@ -1590,7 +1590,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Darwaish, F. and Redpath, S. and Greenwood, K. and Aubertin, C. and Ibey, A.A.M. and Chan, A.D.C. and Green, J.R. and Langlois, R.G.",
@@ -1603,7 +1603,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MH Rahmani, R Berkvens, M Weyn",
@@ -1617,7 +1617,7 @@
             "IMU Development",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Natrisha Francis, Hazwani Suhaimi and Pg Emeroylariffion Abas",
@@ -1630,7 +1630,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Villalba-Meneses, Fernando and Guevara, Cesar and Lojan, Alejandro B. and Gualsaqui, Mario G. and Arias-Serrano, Isaac and Velásquez-López, Paolo A. and Almeida-Galárraga, Diego and Tirado-Espín, Andrés and Marín, Javier and Marín, José J.",
@@ -1644,7 +1644,7 @@
             "Rehabilitation",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Lluva-Plaza, JJ García-Domínguez",
@@ -1658,7 +1658,7 @@
             "Sport",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Mateusz Fiedeń and Michał Olinski",
@@ -1672,7 +1672,7 @@
             "Robotics",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Sigrid van Hoek, Dick Windmeijer, Annemieke Luiten, John Bolte, Barry Schouten",
@@ -1686,7 +1686,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Di Egidio, Angelo and Zulli, Daniele and Contento, Alessandro",
@@ -1699,7 +1699,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Larsson, Linnéa, Andrea Schwaller, Kenneth Holmqvist, Marcus Nyström, and Martin Stridh",
@@ -1713,7 +1713,7 @@
             "HCI",
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Vaessen, Maarten J., Etienne Abassi, Maurizio Mancini, Antonio Camurri, and Beatrice de Gelder",
@@ -1726,7 +1726,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Bamshad Azizi Koutenaei",
@@ -1739,7 +1739,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Yang, Chuan",
@@ -1755,7 +1755,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Nemec, Dušan, Aleš Janota, Michal Gregor, Marián Hruboš, and Rastislav Pirník",
@@ -1769,7 +1769,7 @@
             "Robotics",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "L Elblaus",
@@ -1783,7 +1783,7 @@
             "HCI",
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "TH Nown",
@@ -1796,7 +1796,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "DR Barsoum, MH Zhang, LYC Loke",
@@ -1811,7 +1811,7 @@
             "Robotics",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Michele Paoletti, Alberto Belli, Lorenzo Palma, Michele Paniccia, Francesca Tombolini, Antonio Ruggiero, Massimo Vallasciani, Paola Pierleoni",
@@ -1825,7 +1825,7 @@
             "Medical",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "N Daddaoua, HP Jedema",
@@ -1838,7 +1838,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Patra",
@@ -1851,7 +1851,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "R Islam, M Bennasar, S Holland",
@@ -1864,7 +1864,7 @@
         "tags": [
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "SA Sepúlveda San Martín",
@@ -1877,7 +1877,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Anza, Luis E., Enrique D. Ferreira, and Hamlet E. Suárez",
@@ -1890,7 +1890,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kumawat, Animesh Singh, Kshitij Agarwal, Hossein Rouhani, and Albert H. Vette",
@@ -1903,7 +1903,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "G Sala",
@@ -1918,7 +1918,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "CD Favier, JA Deane, AH McGregor",
@@ -1931,7 +1931,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "OC Ruiz, R Villar, R Weyler",
@@ -1944,7 +1944,7 @@
         "tags": [
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Moghayedi, C Cifuentes, M Munera",
@@ -1960,7 +1960,7 @@
             "Mining & Industry",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Andreas Bergsland",
@@ -1973,7 +1973,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kępski, Michał",
@@ -1986,7 +1986,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "de Klerk, R., Vegter, R. J. K., Leving, M. T., de Groot, S., Veeger, D. H. E. J., van der Woude, L. H. V.",
@@ -2001,7 +2001,7 @@
             "Parasport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "OM Alaoui",
@@ -2018,7 +2018,7 @@
             "HCI",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Gaathaug Olafsen, Linn Therese",
@@ -2033,7 +2033,7 @@
             "Equine",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Gibb, Keely and Yovchev, Nikita and Aubertin, Cheryl and Greenwood, Kim and Redpath, Stephanie and Ibey, Andrew A. M. and Chan, Adrian D. C. and Green, James R. and Langlois, Robert G.",
@@ -2046,7 +2046,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kresie, Scott Wha-Joon",
@@ -2059,7 +2059,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Akins, Jonathan S",
@@ -2073,7 +2073,7 @@
             "Sport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "G DI MARINO",
@@ -2087,7 +2087,7 @@
             "Gait",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "BS Søvegjarto",
@@ -2101,7 +2101,7 @@
             "Robotics",
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Ghezzi",
@@ -2116,7 +2116,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Comotti, Daniele and Ermidoro, Michele and Galizzi, Michael and Vitali, Andrea",
@@ -2129,7 +2129,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Buchanan, Russell, Todd Scrimgeour, Félix Dubé, Wei-Di Chang, Yasasa Abeysirigoonawardena, Adrian Battiston, Justin Bell et al",
@@ -2143,7 +2143,7 @@
             "Robotics",
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Jobbágy, Ákos, Judit Schultheisz, Márk Horváth, and Hanna Réfy Vraskóné",
@@ -2156,7 +2156,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Esser",
@@ -2171,7 +2171,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "R Nagy, I Szalai",
@@ -2184,7 +2184,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Nagy, Roland and Szalai, István",
@@ -2197,7 +2197,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Johnny Nilsson, Adam Gürsoy, Anders Hermanson",
@@ -2210,7 +2210,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Bedřich Said",
@@ -2223,7 +2223,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kim, David and Hilliges, Otmar and Izadi, Shahram and Butler, Alex D and Chen, Jiawen and Oikonomidis, Iason and Olivier, Patrick",
@@ -2236,7 +2236,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Harithuddin, AS Mohd and Trivailo, PM",
@@ -2249,7 +2249,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "AD Peralta de Aguas",
@@ -2263,7 +2263,7 @@
             "Mining & Industry",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Marín Boné",
@@ -2278,7 +2278,7 @@
             "Rehabilitation",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "L Moumdjian, JR Verbiest, N Vanbilsen",
@@ -2291,7 +2291,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Habl",
@@ -2304,7 +2304,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Molina, Javier and Hirai, Shinichi",
@@ -2318,7 +2318,7 @@
             "Robotics",
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MacCallum, John, Rama Gottfried, Ilya Rostovtsev, Jean Bresson, and Adrian Freed",
@@ -2331,7 +2331,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Rusch, Curtis J and Green, Daniel R and Sager, Derek S and McGarry, Jared D and Morasch, Jonathan T and Downs, Joseph A",
@@ -2344,7 +2344,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "EG Spaich, PR Kantan, M Gammelby, S Jensen",
@@ -2358,7 +2358,7 @@
             "Gait",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Daly, Robin M., Rachel L. Duckham, Jamie L. Tait, Timo Rantalainen, Caryl A. Nowson, Dennis R. Taaffe, Kerrie Sanders, Keith D. Hill, Dawson J. Kidgell, and Lucy Busija",
@@ -2372,7 +2372,7 @@
             "Sport",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "VM Konola, J Parkkari, J Multanen, R Nikander",
@@ -2386,7 +2386,7 @@
             "Sport",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "RM Daly, J Gianoudis, B De Ross, SL O'Connell",
@@ -2399,7 +2399,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Connysson, M Rhodin, A Bergh",
@@ -2413,7 +2413,7 @@
             "Equine",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Virginie Otlet, Clémence Vandamme, Thibault Warlop, Frédéric Crevecoeur & Renaud Ronsse",
@@ -2429,7 +2429,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "ACC de Sousa, T Olmo-Fajardo, Y Alonso-Cadierno",
@@ -2443,7 +2443,7 @@
             "Sport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Paoletti, M.; Belli, A.; Palma, L.; Pierleoni, P.",
@@ -2457,7 +2457,7 @@
             "Medical",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "G VERDE",
@@ -2471,7 +2471,7 @@
             "Medical",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Christoph Praschl, Oliver Krauss, Gerald A. Zwettler",
@@ -2484,7 +2484,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "FA Salim, DBW Postma, F Haider, S Luz",
@@ -2497,7 +2497,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "C Hilton, K Hawkins, P Tew, F Collins",
@@ -2511,7 +2511,7 @@
             "Music & Arts",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Nemec, Dušan, Marián Hruboš, Rastislav Pirník, Aleš Janota, and Vojtech Šimák",
@@ -2525,7 +2525,7 @@
             "Robotics",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S. Farber, H. Allaka, I. Klein and M. Groper",
@@ -2538,7 +2538,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "SN Matos, OF Coletti, F Ugucioni Filho",
@@ -2551,7 +2551,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "SW Kresie, DA Hawkins",
@@ -2564,7 +2564,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Haider, Fasih and Salim, Fahim and Naghashi, Vahid and Tasdemir, Sena Busra Yengec and Tengiz, Izem and Cengiz, Kubra and Postma, Dees and Delden, Robby van and Reidsma, Dennis and van Beijnum, Bert-Jan and Luz, Saturnino",
@@ -2578,7 +2578,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Galinski, Daniel, and Bruno Dehez",
@@ -2592,7 +2592,7 @@
             "IMU Development",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Hass, C Grimm",
@@ -2605,7 +2605,7 @@
         "tags": [
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Wang, Lei and Liu, Tao and Wang, Yihui and Li, Qingguo and Yi, Jingang and Inoue, Yoshio",
@@ -2619,7 +2619,7 @@
             "Gait",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "CH Lee, JH Liou",
@@ -2633,7 +2633,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Pedro Valadão, Harri Piitulainen, Eero A. Haapala, Tiina Parviainen, Janne Avela, and Taija Finni",
@@ -2649,7 +2649,7 @@
             "Rehabilitation",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Terakawa, Tatsuro and Hattori, Yusuke and Long, Siying and Ougino, Takumi and Nishida, Yugo and Komori, Masaharu",
@@ -2662,7 +2662,7 @@
         "tags": [
             "Robotics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "G. Dubus and R. Bresin",
@@ -2675,7 +2675,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "PR Kantan, MB Hansen, JJ Foldager, FS Fjeldgaard",
@@ -2689,7 +2689,7 @@
             "Gait",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Sangbong Nam, Donoung Lee",
@@ -2703,7 +2703,7 @@
             "HCI",
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "JMJ Pouw, LAJL Mazairac, AA van der Zee",
@@ -2717,7 +2717,7 @@
             "Robotics",
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Yewande Adesida, Enrica Papi and Alison H. McGregor",
@@ -2731,7 +2731,7 @@
             "Sport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Bergsland",
@@ -2744,7 +2744,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Roufs, A Vos",
@@ -2757,7 +2757,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Marcin Witczak, Marcin Mrugalski, Marcin Pazera, Norbert Kukurowski",
@@ -2771,7 +2771,7 @@
             "Robotics",
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Hyvärinen, N Kajan, E Kettunen",
@@ -2784,7 +2784,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MBN Fayyad, JR Verbiest, A Ivanova, M Manto",
@@ -2797,7 +2797,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T Kriechbaumer",
@@ -2810,7 +2810,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "JO Nilsson, AK Gupta, P Händel",
@@ -2823,7 +2823,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Marín, JJ Marín",
@@ -2837,7 +2837,7 @@
             "Biomechanics",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Wilson, H Eberle, Y Hayashi, SOH Madgwick",
@@ -2851,7 +2851,7 @@
             "Robotics",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Chen, Wei-Hao and Huang, Bing-Yuan and Chen, Syu-Ru and Yang, Shih-Fan and Lee, Chia-Cheng and Yu, Dah-Shyong and Lin, Yuan-Hsiang",
@@ -2865,7 +2865,7 @@
             "HCI",
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Van der Slikke, RMA and Berger, MAM and Bregman, DJJ and Veeger, HEJ",
@@ -2879,7 +2879,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MP van Dijk, MJM Hoozemans, MAM Berger",
@@ -2894,7 +2894,7 @@
             "Parasport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Ehlers, Kristian, Benjamin Meyer, and Erik Maehle",
@@ -2908,7 +2908,7 @@
             "Robotics",
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Z Wan, FB Klein, H Wang",
@@ -2921,7 +2921,7 @@
         "tags": [
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kwolek, Bogdan, and Michal Kepski",
@@ -2934,7 +2934,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Marín, T Blanco, J de la Torre, JJ Marín",
@@ -2947,7 +2947,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Merja Rantakokko, Matikainen-Tervola, Eeva Aartolahti, Sanna Sihvonen, Julija Chichaeva, Taija Finni, Neil Cronin",
@@ -2960,7 +2960,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Riasat Islam and Simon Holland and Blaine Price and Paul Mulholland",
@@ -2975,7 +2975,7 @@
             "Rehabilitation",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T Rantalainen, L Karavirta, H Pirkola, T Rantanen",
@@ -2988,7 +2988,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Marie Eisersiö and Jenny Yngvesson and Elke Hartmann and Agneta Egenvall",
@@ -3001,7 +3001,7 @@
         "tags": [
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Qianhui Men and Clare Teng and Lior Drukker and Aris T. Papageorghiou and J. Alison Noble",
@@ -3014,7 +3014,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Úna Monaghan",
@@ -3027,7 +3027,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "B Di Donato, J Dooley, L Coccioli",
@@ -3040,7 +3040,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Larsson, Linnéa, Andrea Schwaller, Marcus Nyström, and Martin Stridh",
@@ -3054,7 +3054,7 @@
             "HCI",
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Eisersiö",
@@ -3068,7 +3068,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Jobbágy, Ákos, Miklós Majnár, Lilla K. Tóth, and Péter Nagy",
@@ -3081,7 +3081,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Ziad Salem, Felix Lichtenegger, Andreas Peter Weiss, Claude Leiner, Christian Sommer, Franz-Peter Wenzl",
@@ -3095,7 +3095,7 @@
             "IMU Development",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Ahmadi, Amin and Destelle, Francois and Monaghan, David and Moran, Kieran and O'Connor, Noel E and Unzueta, Luis and Linaza, Maria Teresa",
@@ -3109,7 +3109,7 @@
             "Gait",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kim, Seonghye, Kiichi Hirota, Takahiro Nozaki, and Toshiyuki Murakami",
@@ -3124,7 +3124,7 @@
             "Robotics",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kuo, Chun-Ting and Lin, Jun-Ji and Jen, Kuo-Kuang and Hsu, Wei-Li and Wang, Fu-Cheng and Tsao, Tsu-Chin and Yen, Jia-Yush",
@@ -3137,7 +3137,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Denis Deneire and Pierre-Yves Legros",
@@ -3150,7 +3150,7 @@
         "tags": [
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "B Sawaryn, M Klaassen, BJ Van Beijnum, H Zwart",
@@ -3164,7 +3164,7 @@
             "Medical",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T Becker",
@@ -3178,7 +3178,7 @@
             "Robotics",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "F Jamil, DH Kim",
@@ -3192,7 +3192,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kwolek, Bogdan and Kepski, Michal",
@@ -3205,7 +3205,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Merad, E de Montalivet, M Legrand",
@@ -3220,7 +3220,7 @@
             "Robotics",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Michailidis, Tychonas, James Dooley, Niccolò Granieri, and Balandino Di Donato",
@@ -3233,7 +3233,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "김준영， 장선호， 이은상",
@@ -3246,7 +3246,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Crema, C and Depari, A and Flammini, A and Sisinni, Emiliano and Haslwanter, T and Salzmann, S",
@@ -3260,7 +3260,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "C Butera",
@@ -3276,7 +3276,7 @@
             "Exoskeletons",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Lena Norrbrand, Björn Johannesson, Mikael Grönkvist",
@@ -3289,7 +3289,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Lena Norrbrand, PhD, Mikael Grönkvist, PhD, Björn Johannesson, Research Engineer, Annika Rappe, Johan Sjölin, Ola Eiken, MD",
@@ -3302,7 +3302,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "O Majidzadeh Gorjani, A Proto, J Vanus, P Bilik",
@@ -3315,7 +3315,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Yushuai, Zhang and Jianxin, Guo and Xiang, Ji and Rui, Zhu",
@@ -3328,7 +3328,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MN Muhammad",
@@ -3341,7 +3341,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Lu C, Uchiyama H, Thomas D, Shimada A, Taniguchi R-I.",
@@ -3354,7 +3354,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Koutenaei, Bamshad Azizi and Guler, Ozgur and Wilson, Emmanuel and Oetgen, Matthew and Grimm, Patrick and Navab, Nassir and Cleary, Kevin",
@@ -3367,7 +3367,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Michael J. Rose, Kerry E Costello, Samantha Eigenbrot, Kaveh Torabian, Deepak Kumar",
@@ -3380,7 +3380,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Hugmark, Joakim",
@@ -3394,7 +3394,7 @@
             "HCI",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Carlosama, L Zhinin-Vera, C Guevara",
@@ -3407,7 +3407,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J De Jaeger, R Ronsse, V Otlet",
@@ -3420,7 +3420,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Williams, Andrew D",
@@ -3433,7 +3433,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Javier Marín, Teresa Blanco, José J. Marín, Alejandro Moreno, Elena Martitegui, Juan C. Aragüés",
@@ -3447,7 +3447,7 @@
             "Gait",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Pirník, Rastislav, Marián Hruboš, Dušan Nemec, Tomáš Mravec, and Pavol Božek",
@@ -3461,7 +3461,7 @@
             "Robotics",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Sarajchi, E Pasteau, N Guerin",
@@ -3476,7 +3476,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Goina, Maurizio, Marie-Andrée Robitaille, and Roberto Bresin",
@@ -3489,7 +3489,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Alborno, Paolo, Andrea Cera, Stefano Piana, Maurizio Mancini, Radoslaw Niewiadomski, Corrado Canepa, Gualtiero Volpe, and Antonio Camurri",
@@ -3502,7 +3502,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M.T. Engell, A. Byström, E. Hernlund, A. Bergh, H. Clayton, L. Roepstorff, A. Egenvall",
@@ -3517,7 +3517,7 @@
             "Equine",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kimia Hadian Haghighi",
@@ -3530,7 +3530,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "D. Cristaudo and B. Bruder and J. A. Puleo",
@@ -3543,7 +3543,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Merad, Manelle, Étienne de Montalivet, Agnès Roby-Brami, and Nathanaël Jarrassé",
@@ -3558,7 +3558,7 @@
             "Robotics",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Merad, Manelle, Etienne de Montalivet, Agnès Roby-Brami, and Nathanaël Jarrassé",
@@ -3574,7 +3574,7 @@
             "Prosthetics",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Frank, Donya and Landry, Blake J and Calantoni, Joseph",
@@ -3587,7 +3587,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "F Darwaish",
@@ -3600,7 +3600,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Tullino, Stephen K and Swenson, Eric and Tullino, Jessica",
@@ -3613,7 +3613,7 @@
         "tags": [
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Brighton, Charlotte and Olsen, Emil and Pfau, Thilo",
@@ -3627,7 +3627,7 @@
             "Equine",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "W Heikkinen",
@@ -3641,7 +3641,7 @@
             "Gait",
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Rantalainen, Timo and Finni, Taija and Walker, Simon",
@@ -3655,7 +3655,7 @@
             "Sport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Agneta Egenvall",
@@ -3671,7 +3671,7 @@
             "Equine",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Pérez-Soto, J Marín, JJ Marín",
@@ -3686,7 +3686,7 @@
             "Exoskeletons",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T. Rantalainen, W.P. Teo, N.D. Ridgers, N.D. Nuzum, L. Valente, H. Macpherson",
@@ -3699,7 +3699,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Englund, Sandra",
@@ -3712,7 +3712,7 @@
         "tags": [
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Brown, Dom and Renney, Nathan and Stark, Adam and Nash, Chris and Mitchell, Tom",
@@ -3726,7 +3726,7 @@
             "HCI",
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Depari, P Ferrari, A Flammini",
@@ -3740,7 +3740,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Draguet, Camille",
@@ -3755,7 +3755,7 @@
             "Rehabilitation",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Roox, K Hennen",
@@ -3768,7 +3768,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Destelle, François and Ahmadi, Amin and O'Connor, Noel E and Moran, Kieran and Chatzitofis, Anargyros and Zarpalas, Dimitrios and Daras, Petros",
@@ -3782,7 +3782,7 @@
             "IMU Development",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Niewiadomski, Radoslaw, Maurizio Mancini, Stefano Piana, Paolo Alborno, Gualtiero Volpe, and Antonio Camurri",
@@ -3795,7 +3795,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Julien Lebleu, Thierry Gosseye, Christine Detrembleur, Philippe Mahaudens, Olivier Cartiaux, and Massimo Penta",
@@ -3810,7 +3810,7 @@
             "Biomechanics",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Matos, Saulo N. and Coletti, Otávio F. and Zimmer, Rafael and Filho, Fernando U. and de Carvalho, Ricardo C.C. L. and da Silva, Victor R. and Franco, Jorge L. and Pinto, Thomas V. B. and de Barros, Luiz G. D. and Ranieri, Caetano M. and Lopes, Bruno E. and Silva, Diego F. and Ueyama, Jó and Pessin, Gustavo",
@@ -3823,7 +3823,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MP van Dijk, M Kok, MAM Berger",
@@ -3837,7 +3837,7 @@
             "Sport",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Li, Haobo, Aman Shrestha, Hadi Heidari, Julien Le Kernec, and Francesco Fioranelli",
@@ -3851,7 +3851,7 @@
             "Medical",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Cardarelli, P di Florio, A Mengarelli",
@@ -3865,7 +3865,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Mitchell, T. J., Madgwick, S., Rankine, S., Hilton, G., Freed, A. and Nix, A.",
@@ -3878,7 +3878,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Jap, Lilian",
@@ -3891,7 +3891,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Egenvall, Agneta, Lars Roepstorff, Marie Rhodin, Marie Eisersiö, and Hilary M. Clayton",
@@ -3905,7 +3905,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "RB Boudreau, S Carciumaru, Y Chen, DDE Noah",
@@ -3919,7 +3919,7 @@
             "Robotics",
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "C Vandamme, V Otlet, R Ronsse",
@@ -3932,7 +3932,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Gilooly",
@@ -3945,7 +3945,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Jason Metzger, Murray Snyder, John Burks, and Hyung Kang",
@@ -3960,7 +3960,7 @@
             "Marine",
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Metzger, Jason D",
@@ -3975,7 +3975,7 @@
             "Marine",
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Safonova, Margarita, K. Nirmal, A. G. Sreejith, Mayuresh Sarpotdar, S. Ambily, Ajin Prakash, Joice Mathew et al",
@@ -3988,7 +3988,7 @@
         "tags": [
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "C Nakata, H Yamaguchi, Y Inomata",
@@ -4002,7 +4002,7 @@
             "Mining & Industry",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Lena Norrbrand, PhD, Mikael Grönkvist, PhD, Stylianos Kounalakis, Assistant Professor, Kjartan Halvorsen, Professor, Ola Eiken, MD, Professor",
@@ -4016,7 +4016,7 @@
             "Gait",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "P Stefaniak, W Koperska, A Skoczylas, J Witulska",
@@ -4029,7 +4029,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Alfaya Mariño, Andrés",
@@ -4042,7 +4042,7 @@
         "tags": [
             "Robotics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "E Yılmaz",
@@ -4056,7 +4056,7 @@
             "Robotics",
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "EY Liu, L De Arco, M Munera, A Moghayedi",
@@ -4069,7 +4069,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Egenvall, A., A. Byström, L. Roepstorff, M. Rhodin, M. Eisersiö, and H. M. Clayton",
@@ -4083,7 +4083,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "C Osterloh, B Meyer, A Amory, T Pionteck",
@@ -4097,7 +4097,7 @@
             "Robotics",
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Osterloh, Christoph and Pionteck, Thilo and Maehle, Erik",
@@ -4111,7 +4111,7 @@
             "Robotics",
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "N Ghahremani Arekhloo, H Wang, H Parvizi",
@@ -4124,7 +4124,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Gardner, Marcus and Vaidyanathan, Ravi and Burdet, Etienne and Khoo, Boo Cheong",
@@ -4139,7 +4139,7 @@
             "Robotics",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Legrand, Mathilde, Etienne de Montalivet, Manelle Merad, Nathanael Jarrasse, and Agnes Roby-Brami",
@@ -4154,7 +4154,7 @@
             "Robotics",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Lee, Chu-Hui, and Jyun-Han Liou",
@@ -4167,7 +4167,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "João Henrique Torres Santos",
@@ -4183,7 +4183,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Haobo Li",
@@ -4196,7 +4196,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Q Men, C Teng, L Drukker, AT Papageorghiou",
@@ -4209,7 +4209,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "G Coviello, G Avitabile",
@@ -4223,7 +4223,7 @@
             "IMU Development",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Foltyn, R Halfar, M Cerny",
@@ -4236,7 +4236,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T Mitchell, S Madgwick, I Heap",
@@ -4250,7 +4250,7 @@
             "HCI",
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "L Goff-Mignardot, CG Marie",
@@ -4264,7 +4264,7 @@
             "Gait",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Van Der Slikke, RMA and Berger, MAM and Bregman, DJ J and Veeger, HEJ",
@@ -4278,7 +4278,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "N Harrison, G Parton",
@@ -4291,7 +4291,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kandalam, Avinash and Stelter, Michael and Reinmöller, Markus and Reuter, Markus and Charitos, Alexandros",
@@ -4304,7 +4304,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Freed, Adrian, David DeFilippo, Rama Gottfried, John MacCallum, Jeff Lubow, Derek Razo, and David Wessel",
@@ -4317,7 +4317,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Jobbágy, Ákos, Judit Schultheisz, Márk Horváth, Piroska Bacsó, Péter Csuhaj, and Hanna Réfy Vraskó",
@@ -4330,7 +4330,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Demetra Cristaudo, Jack A.Puleo",
@@ -4343,7 +4343,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Marit P. van Dijk, Rienk M.A. van der Slikke, Rob Rupf, Marco J.M. Hoozemans, Monique A.M. Berger, DirkJan H.E.J. Veeger",
@@ -4358,7 +4358,7 @@
             "Parasport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Sisinni, Emiliano and Depari, Alessandro and Bellagente, Paolo and Ferrari, Paolo and Flammini, Alessandra and Pasetti, Marco and Rinaldi, Stefano",
@@ -4372,7 +4372,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Saidi, Houssem and Serrano, Marcos and Irani, Pourang and Hurter, Christophe and Dubois, Emmanuel",
@@ -4385,7 +4385,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Junaedy, H Masuta, Y Fuse, K Sawai",
@@ -4400,7 +4400,7 @@
             "Aerospace",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Alfin Junaedy, Hiroyuki Masuta, Yotaro Fuse, Kei Sawai, Tatsuo Motoyoshi, and Noboru Takagi",
@@ -4415,7 +4415,7 @@
             "Aerospace",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Putman, Esther",
@@ -4428,7 +4428,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Van Der Slikke, RMA and Berger, MAM and Bregman, DJJ and Lagerberg, AH and Veeger, HEJ",
@@ -4443,7 +4443,7 @@
             "Parasport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "R van der Slikke",
@@ -4457,7 +4457,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "BN González González",
@@ -4471,7 +4471,7 @@
             "Sport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Q. Wang and H. Luo and L. Ye and A. Men and F. Zhao and Y. Huang and C. Ou",
@@ -4484,7 +4484,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Z Shao, J Guo, H Zhu, Z Ding",
@@ -4498,7 +4498,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "YZY Zhang, JGY Zhang, RZJ Guo, ZZR Zhu, FWZ Zhao",
@@ -4511,7 +4511,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Wang Q, Ye L, Luo H, Men A, Zhao F, Huang Y",
@@ -4525,7 +4525,7 @@
             "Gait",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Mahdi Elhousni, Xinming Huang",
@@ -4538,7 +4538,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Q Wang, L Ye, H Luo, A Men, F Zhao, C Ou",
@@ -4552,7 +4552,7 @@
             "Gait",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Machaj, Juraj and Racko, Jan and Brida, Peter",
@@ -4565,7 +4565,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Mateusz Fiedeń and Michał Olinski",
@@ -4579,7 +4579,7 @@
             "Robotics",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Q. Wang and H. Luo and L. Ye and A. Men and F. Zhao and Y. Huang and C. Ou",
@@ -4593,7 +4593,7 @@
             "Gait",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Winkler, Christian, Julian Seifert, David Dobbelstein, and Enrico Rukzio",
@@ -4606,7 +4606,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "E Brooks",
@@ -4619,7 +4619,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Ghobadi, Mostafa",
@@ -4632,7 +4632,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "D Bisig, P Palacio, M Romero",
@@ -4645,7 +4645,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Bisig, Daniel, Pablo Palacio, and Muriel Romero",
@@ -4658,7 +4658,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Palacio, Pablo and Bisig, Daniel",
@@ -4671,7 +4671,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Egenvall, H Engström, A Byström",
@@ -4685,7 +4685,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Nirmal, Kaipacheri and Gopinathan, Sreejith Aickara and Mathew, Joice and Sarpotdar, Mayuresh and Suresh, Ambily and Prakash, Ajin and Safonova, Margarita and Murthy, Jayant",
@@ -4698,7 +4698,7 @@
         "tags": [
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Cardarelli, Stefano and Verdini, Federica and Mengarelli, Alessandro and Strazza, Annachiara and Di Nardo, Francesco and Burattini, Laura and Fioretti, Sandro",
@@ -4713,7 +4713,7 @@
             "IMU Development",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Junho Choi, Moon Gu Son, Yong Yi Lee, Kwan H. Lee, Jin Pyo Park, Chang Hun Yeo, Jungseo Park, Sungin Choi, Won Don Kim, Tae Won Kang & Kwanghee Ko",
@@ -4729,7 +4729,7 @@
             "Navigation",
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "D Roggen, A Pouryazdan, M Ciliberto",
@@ -4742,7 +4742,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MT Engell",
@@ -4757,7 +4757,7 @@
             "Equine",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Xinyi Fu, Zhaoyuan Wan, Zhizhang Li, Suiyuan Wang, Te Zhang, Hui Zhang, Longbin Zhang, Xueyu Zhu, and Ruoli Wang",
@@ -4771,7 +4771,7 @@
             "Gait",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Felix Lichtenegger and Andreas Kröpfl and Claude Leiner and Christian Sommer and Christian Krutzler and Andreas P. Weiss",
@@ -4784,7 +4784,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "R Stagni",
@@ -4797,7 +4797,7 @@
         "tags": [
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Adrien Mixte",
@@ -4811,7 +4811,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Günzel, Leonard and Beer, Theresa and Wucherpfennig, Sjard and Boelmann, Jan",
@@ -4824,7 +4824,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Ruiz Carramiñana, JJ Marín Zurdo",
@@ -4838,7 +4838,7 @@
             "Biomechanics",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Marcel Admiraal",
@@ -4851,7 +4851,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Claar, Selma",
@@ -4864,7 +4864,7 @@
         "tags": [
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "JA Puleo, D Cristaudo",
@@ -4877,7 +4877,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "ER Brooks, AC Benson, AS Fox, LM Bruce",
@@ -4891,7 +4891,7 @@
             "Sport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kriechbaumer, Thomas and Blackburn, Kim and Breckon, Toby P and Hamilton, Oliver and Rivas Casado, Monica",
@@ -4906,7 +4906,7 @@
             "Marine",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Marco Antonio Lira-Zamacona, Alma Delhi De León-Hernández, Carlos Omar López-López, and Adriana Martínez-Hernández",
@@ -4920,7 +4920,7 @@
             "Gait",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Bamshad Azizi Koutenaei, Javad Fotouhi, Farshid Alambeigi, Emmanuel Wilson, Ozgur Guler, Mathew Oetgen, Kevin Cleary, Nassir Navab",
@@ -4933,7 +4933,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "BH Sigurðardóttir",
@@ -4946,7 +4946,7 @@
         "tags": [
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Junaedy",
@@ -4961,7 +4961,7 @@
             "Aerospace",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "L Jap, A Holzapfel",
@@ -4974,7 +4974,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Stanev D, Filip K, Bitzas D, Zouras S, Giarmatzis G, Tsaopoulos D, Moustakas K",
@@ -4988,7 +4988,7 @@
             "Rehabilitation",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Malawski, Filip, and Bogdan Kwolek",
@@ -5002,7 +5002,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Witulska, P Stefaniak, B Jachnik, A Skoczylas",
@@ -5016,7 +5016,7 @@
             "Navigation",
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "BD Becker, RE Bridges, A Stiebeiner, R Heidemann, M Wolke",
@@ -5029,7 +5029,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "D Patón Rodríguez",
@@ -5042,7 +5042,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Galotti, M Eisersiö, J Yngvesson",
@@ -5056,7 +5056,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Egenvall, Agneta, Marie Eisersiö, Marie Rhodin, R. van Weeren, and Lars Roepstorff",
@@ -5070,7 +5070,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Eisersiö, Marie, Marie Rhodin, Lars Roepstorff, and Agneta Egenvall",
@@ -5084,7 +5084,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Egenvall, Agneta and Clayton, Hilary M. and Eisersiö, Marie and Roepstorff, Lars and Byström, Anna",
@@ -5098,7 +5098,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Eisersiö, A Byström, J Yngvesson",
@@ -5112,7 +5112,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T. Rantalainen, H. Pirkola, L. Karavirta, T. Rantanen, V. Linnamo",
@@ -5125,7 +5125,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Akins, Jonathan S., Nicholas R. Heebner, Mita Lovalekar, and Timothy C. Sell",
@@ -5138,7 +5138,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Li, Xin and Wang, Yan and Liu, Dawei",
@@ -5152,7 +5152,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Li, X., Wang",
@@ -5166,7 +5166,7 @@
             "Robotics",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "H Hu, X Shi, W Song, Y Yang",
@@ -5180,7 +5180,7 @@
             "Activity Monitoring",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Božek, Pavol, Aleksey Shchenyatsky, Yury Turygin, Yury Nikitin, and Yury Karavaev",
@@ -5194,7 +5194,7 @@
             "Robotics",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Georgiou, Theodoros",
@@ -5209,7 +5209,7 @@
             "Rehabilitation",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Valenti",
@@ -5222,7 +5222,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "PL Várkonyi, M Kocsis, T Ther",
@@ -5235,7 +5235,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Paweł Stefaniak, Dawid Gawelski, Sergii Anufriiev and Paweł Śliwiński",
@@ -5249,7 +5249,7 @@
             "Navigation",
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Schulz, F Lier, I Lütkebohle",
@@ -5263,7 +5263,7 @@
             "Robotics",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Trujillo-León, R Ady, D Reversat",
@@ -5278,7 +5278,7 @@
             "Rehabilitation",
             "Robotics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Vitor Marques & Tariq Pervez Sattar",
@@ -5292,7 +5292,7 @@
             "Robotics",
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Z Xiao, H Wen, A Markham",
@@ -5305,7 +5305,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Halvorsen, Kjartan, and Fredrik Olsson",
@@ -5318,7 +5318,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Rankine, Simon, and Andrew Nix",
@@ -5331,7 +5331,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Stevens, H Malmberg",
@@ -5344,7 +5344,7 @@
         "tags": [
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "B Mechtley, T Ingalls, J Stein, C Rawls",
@@ -5357,7 +5357,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Chattunyakit",
@@ -5370,7 +5370,7 @@
         "tags": [
             "Robotics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "K Zhang",
@@ -5383,7 +5383,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "L Andersson López",
@@ -5396,7 +5396,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "THELMA SVENNS",
@@ -5409,7 +5409,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Shen, Tian-Yi",
@@ -5425,7 +5425,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Suarez, Hamlet and Alonso, Rafael and Arocena, Sofia and Ferreira, Enrique and Roman, Cecilia San and Suarez, Alejo and Lapilover, Valeria",
@@ -5438,7 +5438,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Elena Bardi, Adrian Esser, Peter Wolf, Marta Gandolla, Emilia Ambrosini, Alessandra Pedrocchi, Robert Riener",
@@ -5453,7 +5453,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "THS Li, PH Kuo, CH Cheng, CC Hung",
@@ -5467,7 +5467,7 @@
             "Gait",
             "Robotics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Grech, Charlene and Formosa, Cynthia and Gatt, Alfred",
@@ -5480,7 +5480,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Madgwick, Sebastian OH, Thomas J. Mitchell, Carlos Barreto, and Adrian Freed",
@@ -5493,7 +5493,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Felix Lichtenegger and Claude Leiner and Christian Sommer and Andreas P. Weiss and Franz P. Wenzl and Ziad Salem",
@@ -5506,7 +5506,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Sara García-de-Villa and David Casillas-Pérez and Ana Jiménez-Martín and Juan Jesús García-Domínguez",
@@ -5520,7 +5520,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S. Cardarelli, A. Mengarelli, A. Tigrini, A. Strazza, F. Di Nardo, S. Fioretti, F. Verdini",
@@ -5534,7 +5534,7 @@
             "IMU Development",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Z Salem, AP Weiss, FP Wenzl",
@@ -5547,7 +5547,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T Rietveld, RJK Vegter, RMA van der Slikke",
@@ -5561,7 +5561,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Thomas Rietveld, Riemer J. K. Vegter, Rienk M. A. van der Slikke, Aldo E. Hoekstra, Lucas H. V. van der Woude & Sonja de Groot",
@@ -5575,7 +5575,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Sébastien Mick, Charlotte Marchand, Étienne de Montalivet, Florian Richer, Mathilde Legrand, Alexandre Peudpièce, Laurent Fabre, Christophe Huchet & Nathanaël Jarrassé",
@@ -5591,7 +5591,7 @@
             "Parasport",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "B Bruder, D Cristaudo, JA Puleo",
@@ -5604,7 +5604,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M. Huang and E. Clancy",
@@ -5618,7 +5618,7 @@
             "Rehabilitation",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Meyer, Benjamin and Ehlers, Kristian and Osterloh, Christoph and Maehle, Erik",
@@ -5632,7 +5632,7 @@
             "Robotics",
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Aleksandra Joanna Słyż",
@@ -5645,7 +5645,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Słyż",
@@ -5658,7 +5658,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Schinckus, B Raucent, O Cartiaux",
@@ -5672,7 +5672,7 @@
             "Gait",
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Eisersiö",
@@ -5686,7 +5686,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Marie Eisersi",
@@ -5700,7 +5700,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Thompson",
@@ -5714,7 +5714,7 @@
             "Rehabilitation",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Liu, Yu",
@@ -5727,7 +5727,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Egenvall, Agneta, Lars Roepstorff, Marie Eisersiö, Marie Rhodin, and René Weeren",
@@ -5741,7 +5741,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T Nurmi, J Jaatela, J Vallinoja, H Mäenpää",
@@ -5754,7 +5754,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "N DUBBINI",
@@ -5768,7 +5768,7 @@
             "Gait",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "H Sneck, C Gudinas",
@@ -5781,7 +5781,7 @@
         "tags": [
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Marano, G Tinkhauser, G Anzini, G Leogrande",
@@ -5795,7 +5795,7 @@
             "Gait",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MN Muhammad, Z Salcic, I Kevin",
@@ -5809,7 +5809,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "D Maton, JT Economou, D Galvão Wall",
@@ -5823,7 +5823,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "F Pinti",
@@ -5836,7 +5836,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "JA Moreno-Pérez, I Ruiz-García, I Navarro-Marchal",
@@ -5850,7 +5850,7 @@
             "Sport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Adam Zimmerman",
@@ -5863,7 +5863,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "O Zoufalý",
@@ -5876,7 +5876,7 @@
         "tags": [
             "Rehabilitation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Luomakangas, Pentti",
@@ -5889,7 +5889,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Dubois, Emmanuel, Mathieu Raynal, and Marcos Serrano",
@@ -5902,7 +5902,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Jinwon Son, Hoik Jang, and Young Choi",
@@ -5915,7 +5915,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Mitchell, Thomas, Peter Bennett, Sebastian Madgwick, Edward Davies, and Philip Tew",
@@ -5928,7 +5928,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Fabien B. Wagner, Jean-Baptiste Mignardot, Camille G. Le Goff-Mignardot, Robin Demesmaeker, Salif Komi, Marco Capogrosso, Andreas Rowald, Ismael Seáñez, Miroslav Caban, Elvira Pirondini, Molywan Vat, Laura A. McCracken, Roman Heimgartner, Isabelle Fodor, Anne Watrin, Perrine Seguin, Edoardo Paoles, Katrien Van Den Keybus, Grégoire Eberle, Brigitte Schurch, Etienne Pralong, Fabio Becce, John Prior, Nicholas Buse, Rik Buschman, Esra Neufeld, Niels Kuster, Stefano Carda, Joachim von Zitzewitz, Vincent Delattre, Tim Denison, Hendrik Lambert, Karen Minassian, Jocelyne Bloch, Grégoire Courtine",
@@ -5943,7 +5943,7 @@
             "Rehabilitation",
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Yipei Wang, Qianye Yang, Lior Drukker, Aris Papageorghiou, Yipeng Hu & J. Alison Noble",
@@ -5956,7 +5956,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Yu, J Dean, G Lv",
@@ -5971,7 +5971,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Saidi, Houssem and Serrano, Marcos and Irani, Pourang and Dubois, Emmanuel",
@@ -5984,7 +5984,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Mohrmann, J Schuver, M Yu",
@@ -5997,7 +5997,7 @@
         "tags": [
             "Robotics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "L Moumdjian, B Moens, M Manto, P Cabaraux",
@@ -6010,7 +6010,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "SK Tullino, ED Swenson",
@@ -6023,7 +6023,7 @@
         "tags": [
             "Aerospace"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Hannes Hoelzl, Isak Han and Alberto de Campo",
@@ -6037,7 +6037,7 @@
             "HCI",
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "H Hoelzl, I Han, A de Campo",
@@ -6051,7 +6051,7 @@
             "HCI",
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "N Abhayasinghe, I Murray",
@@ -6065,7 +6065,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Mesquita, Hugo Edgar Pinho",
@@ -6078,7 +6078,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "RJF Janssen, MP van Dijk, T Rietveld",
@@ -6092,7 +6092,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "RJF Janssen, MP Van Dijk, T Rietveld",
@@ -6107,7 +6107,7 @@
             "Rehabilitation",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Kevin Jeulink",
@@ -6121,7 +6121,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Meyer, Benjamin, Kristian Ehlers, Cedric Isokeit, and Erik Maehle",
@@ -6135,7 +6135,7 @@
             "Robotics",
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Thomas Rietveld, Rowie J.F. Janssen, Lucas H.V. van der Woude, Riemer J.K. Vegter, and Sonja de Groot",
@@ -6149,7 +6149,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "L Poukens, L Bellinkx",
@@ -6164,7 +6164,7 @@
             "Rehabilitation",
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "van der Slikke, Rienk MA, Daan JJ Bregman, Monique AM Berger, Annemarie MH de Witte, and Dirk-Jan (H) EJ Veeger",
@@ -6178,7 +6178,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Harri Piitulainen and Juha-Pekka Kulmala and Helena Mäenpää and Timo Rantalainen",
@@ -6191,7 +6191,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Turchet, Luca",
@@ -6204,7 +6204,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "L Turchet",
@@ -6217,7 +6217,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A Byström, A Egenvall, M Eisersiö, MT Engell, S Lykken",
@@ -6232,7 +6232,7 @@
             "Equine",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Jo, Youngji and Barthel, Nathan and Stierman, Elizabeth and Clifton, Kathryn and Pak, Esther and Ezeiru, Sonachi and Ekweremadu, Diwe and Onugu, Nnaemeka and Egwu, Elijah and Akoh, Ochayi and Uzunyayla, Orkan and Van Hulle, Suzanne",
@@ -6245,7 +6245,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "F Michaud, R Pazos, U Lugrís, J Cuadrado",
@@ -6259,7 +6259,7 @@
             "Rehabilitation",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Witchel, Harry J and Oberndorfer, Cäcilia and Needham, Robert and Healy, Aoife and Westling, Carina EI and Guppy, Joseph H and Bush, Jake and Barth, Jens and Herberz, Chantal and Roggen, Daniel and others",
@@ -6273,7 +6273,7 @@
             "Gait",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Moataz, Amr and Soliman, Ahmed and Ghanem, Ahmed M and al-Shatouri, Mohammad and Atia, Ayman and Rashed, Essam A",
@@ -6286,7 +6286,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Marit P van Dijk, Louise I Heringa, Monique A M Berger, Marco J M Hoozemans, DirkJan H E J Veeger",
@@ -6300,7 +6300,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "V OTLET",
@@ -6315,7 +6315,7 @@
             "Rehabilitation",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Virginie Otlet",
@@ -6330,7 +6330,7 @@
             "Rehabilitation",
             "Prosthetics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "FA Salim, F Haider, D Postma",
@@ -6344,7 +6344,7 @@
             "Sport",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MH Rahmani",
@@ -6357,7 +6357,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Amory, Ammar, Benjamin Meyer, Christoph Osterloh, Thomas Tosik, and Erik Maehle",
@@ -6371,7 +6371,7 @@
             "Robotics",
             "Marine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Merad, Manelle, Agnes Roby-Brami, and Nathanaël Jarrassé",
@@ -6387,7 +6387,7 @@
             "Prosthetics",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Lior Drukker, Harshita Sharma, Richard Droste, Mohammad Alsharid, Pierre Chatelain, J. Alison Noble & Aris T. Papageorghiou",
@@ -6400,7 +6400,7 @@
         "tags": [
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "RMA van der Slikke, T Rietveld",
@@ -6415,7 +6415,7 @@
             "Parasport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Marit P. van Dijk and Marco J.M. Hoozemans and Monique A.M. Berger and DirkJan H.E.J. Veeger",
@@ -6430,7 +6430,7 @@
             "Parasport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "A de Bruijn",
@@ -6444,7 +6444,7 @@
             "Parasport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Bolotin, Yury and Savin, Vladimir",
@@ -6457,7 +6457,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "T Aeria-Nordgren, V Berg",
@@ -6471,7 +6471,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "J Helenius",
@@ -6485,7 +6485,7 @@
             "Gait",
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Serrano",
@@ -6498,7 +6498,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Angelica Cornelia Pollard-Knight, Franck J. Coly, Jada A. Plummer, Justin Korn",
@@ -6511,7 +6511,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Yelluru, Suhas Niranjan, Ranjith Ravindra Shanbhag, and S. N. Omkar",
@@ -6524,7 +6524,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Bagalciague, F., C. San Román, M. Arocena, H. Suárez, E. Ferreira, and N. Peña",
@@ -6537,7 +6537,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "HY Tang, SH Tan, TY Su, CJ Chiang, HH Chen",
@@ -6550,7 +6550,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "OM Alaoui, F Expert, G Morel",
@@ -6566,7 +6566,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "LI Heringa",
@@ -6580,7 +6580,7 @@
             "Rehabilitation",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "V de Vette",
@@ -6594,7 +6594,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Witchel, Harry J., Robert Needham, Aoife Healy, Joseph H. Guppy, Jake Bush, Cäcilia Oberndorfer, Chantal Herberz et al",
@@ -6607,7 +6607,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Aiswarya Nagasubramony, Rebecca F Player, Carina E I Westling, Kathleen Galvin, Harry J. Witchel",
@@ -6620,7 +6620,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Gualda, David and García, Juan Jesús and Jiménez, Ana and Rocandio, Adrián and Bousdar, Dina and Muñoz Díaz, Estefanía",
@@ -6633,7 +6633,7 @@
         "tags": [
             "Gait"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Saidi, Houssem, Marcos Serrano, Pourang Irani, Christophe Hurter, and Emmanuel Dubois",
@@ -6646,7 +6646,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Holm, Malin, Christoffer Roepstorff, and Martin Svedberg",
@@ -6659,7 +6659,7 @@
         "tags": [
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Rantalainen, Timo and Hesketh, Kylie D and Rodda, Christine and Duckham, Rachel L",
@@ -6673,7 +6673,7 @@
             "Sport",
             "Biomechanics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "R Nagy, I Szalai",
@@ -6686,7 +6686,7 @@
         "tags": [
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Yu",
@@ -6701,7 +6701,7 @@
             "Robotics",
             "Exoskeletons"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Lila Bozgeyikli and Ren Bozgeyikli",
@@ -6714,7 +6714,7 @@
         "tags": [
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Zahiri-Rad, AP Weiss, A Kröpfl",
@@ -6727,7 +6727,7 @@
         "tags": [
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Salem, Ziad and Weiss, Andreas Peter",
@@ -6740,7 +6740,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "P Kartoidjojo",
@@ -6753,7 +6753,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "MA Huang, EA Clancy",
@@ -6767,7 +6767,7 @@
             "Rehabilitation",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Antonino Proto, Martin Schmidt, Jaroslav Vondrak, Jan Kubicek, Gianfranco Paternò, Jan Jargus, Marek Penhaker",
@@ -6780,7 +6780,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Islam, Riasat, Simon Holland, Theodoros Georgiou, Blaine Price, and Paul Mulholland",
@@ -6795,7 +6795,7 @@
             "Rehabilitation",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "V Della-Libera, A Llaria, G Terrasson",
@@ -6808,7 +6808,7 @@
         "tags": [
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Chalkley, Joe D and Ranji, Thomas T and Westling, Carina EI and Chockalingam, Nachiappan and Witchel, Harry J",
@@ -6822,7 +6822,7 @@
             "HCI",
             "Activity Monitoring"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Riasat Siam Islam",
@@ -6836,7 +6836,7 @@
             "Rehabilitation",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "RMA van der Slikke, MAM Berger, DJJ Bregman",
@@ -6850,7 +6850,7 @@
             "Sport",
             "Parasport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "Islam, Riasat, Simon Holland, Blaine Price, Theodoros Georgiou, and Paul Mulholland",
@@ -6865,7 +6865,7 @@
             "Rehabilitation",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "M Eisersiö, A Egenvall, J Yngvesson",
@@ -6879,7 +6879,7 @@
             "Sport",
             "Equine"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "S Whatley",
@@ -6892,7 +6892,7 @@
         "tags": [
             "Music & Arts"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "R Hintz-Madsen",
@@ -6906,7 +6906,7 @@
             "Robotics",
             "HCI"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "ΕΑ Μαλιαρός",
@@ -6920,7 +6920,7 @@
             "Gait",
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "ΕΓ Καΐκης",
@@ -6933,7 +6933,7 @@
         "tags": [
             "Sport"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "ЮВ Болотин, ВА Савин",
@@ -6947,7 +6947,7 @@
             "Navigation",
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "中田 知沙 and 猪俣 雄太 and 上村 巧 and 山口 浩和",
@@ -6961,7 +6961,7 @@
             "Mining & Industry",
             "Ergonomics"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "梁橋",
@@ -6976,7 +6976,7 @@
             "Aerospace",
             "Navigation"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "有水賢吾",
@@ -6991,7 +6991,7 @@
             "Navigation",
             "Mining & Industry"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "平野砂峰旅， 落晃子",
@@ -7004,7 +7004,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "이창준， 이정근",
@@ -7017,7 +7017,7 @@
         "tags": [
             "IMU Development"
         ],
-        "comment": ""
+        "reason": ""
     },
     {
         "authors": "박성우",
@@ -7031,6 +7031,6 @@
             "Robotics",
             "Medical"
         ],
-        "comment": ""
+        "reason": ""
     }
 ]

@@ -14,7 +14,7 @@ class Publication:
     doi: str
     product: str
     tags: list[str]
-    comment: str
+    reason: str
 
     def __eq__(self, other: Self) -> bool:  # type: ignore[override]
         matcher = SequenceMatcher(None, self.title.lower(), other.title.lower())

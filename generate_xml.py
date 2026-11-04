@@ -22,8 +22,8 @@ for publication in [p for p in publications if p.product not in ["x-IMU", "x-BIM
 for publication in [p for p in publications if len(p.tags) == 0]:
     print(f"No tags: {publication.title}")
 
-for publication in [p for p in ignore if p.comment == ""]:
-    print(f"No comment: {publication.title}")
+for publication in [p for p in ignore if p.reason == ""]:
+    print(f"No reason: {publication.title}")
 
 publications = sorted(publications, key=lambda publication: (-int(publication.year), publication.title.lower()))
 
