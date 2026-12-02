@@ -656,6 +656,19 @@
         "reason": "Unlisted product"
     },
     {
+        "authors": "J Roufs, A Vos",
+        "title": "Faculteit Revalidatiewetenschappen",
+        "venue": "University of Hasselt",
+        "year": "2021",
+        "url": "https://documentserver.uhasselt.be/bitstream/1942/38289/1/dfce53e2-fbae-4e61-9021-206e530611e7.pdf",
+        "doi": "https://documentserver.uhasselt.be/bitstream/1942/38289/1/dfce53e2-fbae-4e61-9021-206e530611e7.pdf",
+        "product": "NGIMU",
+        "tags": [
+            "Rehabilitation"
+        ],
+        "reason": "Duplicate"
+    },
+    {
         "authors": "L Dumbell, L Rowe, J Douglas",
         "title": "Find this output at Hartpury Pure",
         "venue": "NA",

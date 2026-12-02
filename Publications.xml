@@ -1305,7 +1305,7 @@
 	<paper>
 		<author>M Ghezzi</author>
 		<title>Development of a hybrid FES-ArmeoSpring system for enhancing upper limb stroke rehabilitation</title>
-		<venue>POLITECNICO DI MILANO</venue>
+		<venue>Politecnico di Milano</venue>
 		<year>2023</year>
 		<doi>https://hdl.handle.net/10589/234878</doi>
 		<product>x-IMU3</product>
@@ -1435,7 +1435,7 @@
 	<paper>
 		<author>M Eisersiö</author>
 		<title>Straight from the horse's mouth</title>
-		<venue>Swedish University of Agricultural Science</venue>
+		<venue>Ph.D Theses, Swedish University of Agricultural Sciences</venue>
 		<year>2023</year>
 		<doi>https://doi.org/10.54612/a.7hu21nar1i</doi>
 		<product>NGIMU</product>
@@ -1586,9 +1586,9 @@
 		</tags>
 	</paper>
 	<paper>
-		<author>Rowald, A., Komi, S., Demesmaeker, R. et al.</author>
+		<author>Andreas Rowald, Salif Komi, Robin Demesmaeker, Edeny Baaklini, Sergio Daniel Hernandez-Charpak, Edoardo Paoles, Hazael Montanaro, Antonino Cassara, Fabio Becce, Bryn Lloyd, Taylor Newton, Jimmy Ravier, Nawal Kinany, Marina D'Ercole, Aurélie Paley, Nicolas Hankov, Camille Varescon, Laura McCracken, Molywan Vat, Miroslav Caban, Anne Watrin, Charlotte Jacquet, Léa Bole-Feysot, Cathal Harte, Henri Lorach, Andrea Galvez, Manon Tschopp, Natacha Herrmann, Moïra Wacker, Lionel Geernaert, Isabelle Fodor, Valentin Radevich, Katrien Van Den Keybus, Grégoire Eberle, Etienne Pralong, Maxime Roulet, Jean-Baptiste Ledoux, Eleonora Fornari, Stefano Mandija, Loan Mattera, Roberto Martuzzi, Bruno Nazarian, Stefan Benkler, Simone Callegari, Nathan Greiner, Benjamin Fuhrer, Martijn Froeling, Nik Buse, Tim Denison, Rik Buschman, Christian Wende, Damien Ganty, Jurriaan Bakker, Vincent Delattre, Hendrik Lambert, Karen Minassian, Cornelis A T van den Berg, Anne Kavounoudias, Silvestro Micera, Dimitri Van De Ville, Quentin Barraud, Erkan Kurt, Niels Kuster, Esra Neufeld, Marco Capogrosso, Leonie Asboth, Fabien B Wagner, Jocelyne Bloch, and Grégoire Courtine</author>
 		<title>Activity-dependent spinal cord neuromodulation rapidly restores trunk and leg motor functions after complete paralysis</title>
-		<venue>Nat Med</venue>
+		<venue>Nature Medicine</venue>
 		<year>2022</year>
 		<doi>https://doi.org/10.1038/s41591-021-01663-5</doi>
 		<product>NGIMU</product>
@@ -1646,12 +1646,13 @@
 	<paper>
 		<author>A Vos, J Roufs</author>
 		<title>Auditory motor coupling and rhythm perception in children with Developmental Coordination Disorder compared to typically developing children: a case-controlled study</title>
-		<venue>UHasselt</venue>
+		<venue>Masters Theses, Hasselt University</venue>
 		<year>2022</year>
 		<doi>http://hdl.handle.net/1942/38289</doi>
 		<product>NGIMU</product>
 		<tags>
 			<tag>Gait</tag>
+			<tag>Medical</tag>
 		</tags>
 	</paper>
 	<paper>
@@ -1764,7 +1765,7 @@
 	<paper>
 		<author>J De Jaeger, R Ronsse, V Otlet</author>
 		<title>Influence of different environmental contexts on gait parameters in patients with Parkinson's disease</title>
-		<venue>École polytechnique de Louvain</venue>
+		<venue>Masters Theses, Université catholique de Louvain</venue>
 		<year>2022</year>
 		<doi>https://hdl.handle.net/2078.2/26527</doi>
 		<product>NGIMU</product>
@@ -2108,7 +2109,7 @@
 	<paper>
 		<author>FPIO CECCA</author>
 		<title>Analisi ed implementazione di algoritmi per il monitoraggio del cammino in pazienti con Parkinson's Disease</title>
-		<venue>UNIVERSITA POLITECNICA DELLE MARCHE</venue>
+		<venue>Università Politecnica delle Marche</venue>
 		<year>2021</year>
 		<doi>https://hdl.handle.net/20.500.12075/10864</doi>
 		<product>NGIMU</product>
@@ -2164,7 +2165,7 @@
 	<paper>
 		<author>OM Alaoui</author>
 		<title>Developing a Human-Machine Control Interface for the Detection of Motion Intentions in a Self-Balanced Lower-Limb Exoskeleton</title>
-		<venue>Institut des Systèmes Intelligents et de Robotique</venue>
+		<venue>Ph.D Theses, Institut des Systèmes Intelligents et de Robotique</venue>
 		<year>2021</year>
 		<doi>https://www.theses.fr/2021SORUS534</doi>
 		<product>NGIMU</product>
@@ -2179,7 +2180,7 @@
 	<paper>
 		<author>Kresie, Scott Wha-Joon</author>
 		<title>Development and Evaluation of an IMU-Based Wearable Device for ACL Injury Research</title>
-		<venue>Masters Theses</venue>
+		<venue>Masters Theses, University of California, Davis</venue>
 		<year>2021</year>
 		<doi>https://www.proquest.com/openview/970134fc59b1e0f3ebd1d774b38be74c</doi>
 		<product>NGIMU</product>
@@ -2246,17 +2247,6 @@
 			<tag>Parasport</tag>
 			<tag>Rehabilitation</tag>
 			<tag>Sport</tag>
-		</tags>
-	</paper>
-	<paper>
-		<author>J Roufs, A Vos</author>
-		<title>Faculteit Revalidatiewetenschappen</title>
-		<venue>University of Hasselt</venue>
-		<year>2021</year>
-		<doi>https://documentserver.uhasselt.be/bitstream/1942/38289/1/dfce53e2-fbae-4e61-9021-206e530611e7.pdf</doi>
-		<product>NGIMU</product>
-		<tags>
-			<tag>Rehabilitation</tag>
 		</tags>
 	</paper>
 	<paper>
@@ -2643,7 +2633,7 @@
 	<paper>
 		<author>D De Coeyer, A Legrand, R Ronsse</author>
 		<title>Adaptive control of an active ankle prosthesis</title>
-		<venue>Ecole polytechnique de Louvain</venue>
+		<venue>Masters Theses, Université catholique de Louvain</venue>
 		<year>2020</year>
 		<doi>https://hdl.handle.net/2078.2/31942</doi>
 		<product>NGIMU</product>
@@ -2790,7 +2780,7 @@
 	<paper>
 		<author>A Patra</author>
 		<title>Delving deep into fetal ultrasound video analysis</title>
-		<venue>University of Oxford</venue>
+		<venue>Ph.D Theses, University of Oxford</venue>
 		<year>2020</year>
 		<doi>https://ora.ox.ac.uk/objects/uuid:b3773c34-ba3c-4ee8-9ead-2a7c65c9ff5b/files/d8623hz08q</doi>
 		<product>NGIMU</product>
@@ -2801,7 +2791,7 @@
 	<paper>
 		<author>de Klerk, R., Vegter, R. J. K., Leving, M. T., de Groot, S., Veeger, D. H. E. J., van der Woude, L. H. V.</author>
 		<title>Determining and Controlling External Power Output During Regular Handrim Wheelchair Propulsion</title>
-		<venue>JoVE</venue>
+		<venue>Journal of Visualized Experiments (JoVE)</venue>
 		<year>2020</year>
 		<doi>https://doi.org/10.3791/60492</doi>
 		<product>NGIMU</product>
@@ -3282,7 +3272,7 @@
 	<paper>
 		<author>Su-Hong Eom and Sun-Jong Na and Sang-Hyun Lee and Se-Hoon Park and Eung-Hyuk Lee</author>
 		<title>A Preliminary Study of Ankle Variable Hybrid Above-knee Prostheses</title>
-		<venue>ICINCO</venue>
+		<venue>International Conference on Informatics in Control, Automation and Robotics (ICINCO)</venue>
 		<year>2019</year>
 		<doi>https://doi.org/10.5220/0007952807890794</doi>
 		<product>NGIMU</product>
@@ -3576,9 +3566,9 @@
 		</tags>
 	</paper>
 	<paper>
-		<author>L Goff-Mignardot, CG Marie</author>
+		<author>Camille Le Goff-Mignardot</author>
 		<title>Neuroprosthetic Technologies to Evaluate and Train Leg Motor Control in Neurologically Impaired Individuals</title>
-		<venue>EPFL</venue>
+		<venue>Ph.D Theses, École Polytechnique Fédérale de Lausanne (EPFL)</venue>
 		<year>2019</year>
 		<doi>https://doi.org/10.5075/epfl-thesis-9339</doi>
 		<product>NGIMU</product>
@@ -3750,7 +3740,7 @@
 	<paper>
 		<author>V OTLET</author>
 		<title>Towards artificial sensory feedback for lower-limb amputees</title>
-		<venue>École polytechnique de Louvain</venue>
+		<venue>Masters Theses, Université catholique de Louvain</venue>
 		<year>2019</year>
 		<doi>https://hdl.handle.net/2078.2/12319</doi>
 		<product>x-IMU</product>
@@ -3912,7 +3902,7 @@
 	<paper>
 		<author>I DE THYSEBAERT, R RONSSE, A JANKOVSKI</author>
 		<title>Augmented feedback for lower-limb amputees</title>
-		<venue>Ecole polytechnique de Louvain (EPL)</venue>
+		<venue>Masters Theses, Université catholique de Louvain</venue>
 		<year>2018</year>
 		<doi>https://hdl.handle.net/2078.2/16346</doi>
 		<product>x-IMU</product>
@@ -3925,7 +3915,7 @@
 	<paper>
 		<author>I de Thysebaert, R Ronsse, A Jankovski</author>
 		<title>Augmented feedback for lower-limb amputees-Gait perturbation by vibrotactile stimulation of the patellar tendon: proof of concept</title>
-		<venue>Ecole polytechnique de Louvain</venue>
+		<venue>Masters Theses, Université catholique de Louvain</venue>
 		<year>2018</year>
 		<doi>https://hdl.handle.net/2078.2/6760</doi>
 		<product>x-IMU</product>
@@ -4157,7 +4147,7 @@
 	<paper>
 		<author>R van der Slikke</author>
 		<title>Out of the lab, onto the court: Wheelchair Mobility Performance quantified</title>
-		<venue>Delft University of Technology</venue>
+		<venue>Ph.D Theses, Delft University of Technology</venue>
 		<year>2018</year>
 		<doi>https://doi.org/10.4233/uuid:d8cffad9-efaf-400b-8e36-5d8eb8becc86</doi>
 		<product>x-IMU</product>
@@ -4193,7 +4183,7 @@
 	<paper>
 		<author>D Roggen, A Pouryazdan, M Ciliberto</author>
 		<title>Poster: BlueSense-Designing an extensible platform for wearable motion sensing, sensor research and IoT applications</title>
-		<venue>EWSN</venue>
+		<venue>International Conference on Embedded Wireless Systems and Networks (EWSN)</venue>
 		<year>2018</year>
 		<doi>https://www.ewsn.org/file-repository/ewsn-2018/177_178_roggen.pdf</doi>
 		<product>x-IMU</product>
@@ -4725,7 +4715,7 @@
 		</tags>
 	</paper>
 	<paper>
-		<author>Witchel, Harry J., Robert Needham, Aoife Healy, Joseph H. Guppy, Jake Bush, Cäcilia Oberndorfer, Chantal Herberz et al</author>
+		<author>Harry J. Witchel, Robert Needham, Aoife Healy, Joseph H. Guppy, Jake Bush, Cäcilia Oberndorfer, Chantal Herberz, Carina E. I. Westling, Dawit Kim, Daniel Roggen, Jens Barth, Björn M. Eskofier, Waqar Rashid, Nachiappan Chockalingam, and Jochen Klucken</author>
 		<title>Using wearable inertial sensors to compare different versions of the dual task paradigm during walking</title>
 		<venue>Proceedings of the European Conference on Cognitive Ergonomics 2017</venue>
 		<year>2017</year>
@@ -4793,17 +4783,6 @@
 		</tags>
 	</paper>
 	<paper>
-		<author>OC Ruiz, R Villar, R Weyler</author>
-		<title>Design of a bench to allocate accelerometers and gyroscopes on a sailplane</title>
-		<venue>Undergraduate Theses</venue>
-		<year>2016</year>
-		<doi>https://core.ac.uk/download/pdf/81578544.pdf</doi>
-		<product>x-IMU</product>
-		<tags>
-			<tag>Aerospace</tag>
-		</tags>
-	</paper>
-	<paper>
 		<author>Kępski, Michał</author>
 		<title>Detekcja upadku I wybranych akcji na sekwencjach obrazów cyfrowych</title>
 		<venue>Ph.D Theses, University of Rzeszów</venue>
@@ -4815,7 +4794,7 @@
 		</tags>
 	</paper>
 	<paper>
-		<author>Buchanan, Russell, Todd Scrimgeour, Félix Dubé, Wei-Di Chang, Yasasa Abeysirigoonawardena, Adrian Battiston, Justin Bell et al</author>
+		<author>Russell Buchanan, Todd Scrimgeour, Félix Dubé, Wei-Di Chang, Yasasa Abeysirigoonawardena, Adrian Battiston, Justin Bell, Osborn Berko, Sinead Bolt, Louis-Jacques Bourdages, Wayne Chang, Alexander Chatron-Michaud, Daniel Bowen Dermot, Riad El Muriby, Parker Ewan, Arthur Fabre, Adrian Guindani, Tianbo Hong, Dihia Idrici, Reid Kostenuk, Jey Kumar, Veronique Lagacé, Auguste Lalande, Ali Lashari, Oliver Limoyo, Bei Chen Liu, David Lougheed, Jeremy Mallette, Alexandre Nasr, Brennan Nichyporuk, Thomas Oo, Jana Pavlasek, Peter Quinn, Ahmed Sami, Daniel Shehata, Yulin Shi, Alex Smith, Brittany Stott, Tristan Struthers, Monica Ung, Jiajun Wang, Daniel Wang, Mathieu Wang, Malcolm Watt, Ryan Xu, and Yichi Zhang</author>
 		<title>Development of an Autonomous Underwater Vehicle for the 19th Annual RoboSub Competition: Bradbury</title>
 		<venue>19th Annual RoboSub Competition: Bradbury</venue>
 		<year>2016</year>
@@ -4852,7 +4831,7 @@
 	<paper>
 		<author>T Kriechbaumer</author>
 		<title>Field-based measurement of hydrodynamics associated with engineered in-channel structures: the example of fish pass assessment</title>
-		<venue>CRANFIELD UNIVERSITY</venue>
+		<venue>Ph.D Theses, Cranfield University</venue>
 		<year>2016</year>
 		<doi>http://dspace.lib.cranfield.ac.uk/handle/1826/11315</doi>
 		<product>x-IMU</product>
@@ -4956,7 +4935,7 @@
 		</tags>
 	</paper>
 	<paper>
-		<author>Safonova, Margarita, K. Nirmal, A. G. Sreejith, Mayuresh Sarpotdar, S. Ambily, Ajin Prakash, Joice Mathew et al</author>
+		<author>Margarita Safonova, K. Nirmal, A. G. Sreejith, Mayuresh Sarpotdar, Ambily Suresh, Ajin Prakash, Joice Mathew, Jayant Murthy, Devarajan Anand, B. V. N. Kapardhi, B. Suneel Kumar, and P. M. Kulkarni</author>
 		<title>Measurements of gondola motion on a stratospheric balloon flight</title>
 		<venue>IIA Technical Report Series No. 16, pp. 1-9, 2016</venue>
 		<year>2016</year>
@@ -5215,9 +5194,20 @@
 		</tags>
 	</paper>
 	<paper>
+		<author>Oscar Castro Ruiz</author>
+		<title>Design of a bench to allocate accelerometers and gyroscopes on a sailplane</title>
+		<venue>Undergraduate Theses, Universitat Politècnica de Catalunya (UPC)</venue>
+		<year>2015</year>
+		<doi>https://core.ac.uk/download/pdf/81578544.pdf</doi>
+		<product>x-IMU</product>
+		<tags>
+			<tag>Aerospace</tag>
+		</tags>
+	</paper>
+	<paper>
 		<author>Gaathaug Olafsen, Linn Therese</author>
 		<title>Developing a Welfare-friendly Training Method for Sport horses: Behavior, Pressure Algometry and Biomechanical measurements</title>
-		<venue>Norwegian University of Life Sciences (NMBU)</venue>
+		<venue>Masters Theses, Norwegian University of Life Sciences (NMBU)</venue>
 		<year>2015</year>
 		<doi>http://hdl.handle.net/11250/293279</doi>
 		<product>x-IMU</product>
@@ -5230,7 +5220,7 @@
 	<paper>
 		<author>BS Søvegjarto</author>
 		<title>Development of a full-size low price Automatic Survey Vessel (ASV) for hydroacoustic work</title>
-		<venue>UNIVERSITY OFOSLO Department of Physics</venue>
+		<venue>University of Oslo, Department of Physics</venue>
 		<year>2015</year>
 		<doi>https://core.ac.uk/download/pdf/30904573.pdf</doi>
 		<product>x-IMU</product>
@@ -5879,7 +5869,7 @@
 	<paper>
 		<author>Hugmark, Joakim</author>
 		<title>Inertial-aided EKF-based Structure from Motion for Robust Real-time Augmented Reality</title>
-		<venue>Masters Theses</venue>
+		<venue>Masters Theses, KTH Royal Institute of Technology</venue>
 		<year>2013</year>
 		<doi>http://www.diva-portal.org/smash/get/diva2:699697/FULLTEXT01.pdf</doi>
 		<product>x-IMU</product>
@@ -6045,7 +6035,7 @@
 	<paper>
 		<author>T Mitchell, S Madgwick, I Heap</author>
 		<title>Musical Interaction with Hand Posture and Orientation: A Toolbox of Gestural Control Mechanisms</title>
-		<venue>NIME</venue>
+		<venue>International Conference on New Interfaces for Musical Expression (NIME)</venue>
 		<year>2012</year>
 		<doi>https://doi.org/10.5281/zenodo.1180543</doi>
 		<product>x-IMU</product>
