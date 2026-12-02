@@ -900,6 +900,21 @@
         "reason": ""
     },
     {
+        "authors": "Alejandro Pascual-Valdunciel, Marcos Sacristán-Moraleda, Verónica Giménez de Béjar, Julián Benito-León, Juan Marín-Lahoz, Jaime Ibañez, and Daniel Martin",
+        "title": "Altered Visual Hand Feedback in Virtual Reality: An Exploratory Study in Essential Tremor",
+        "venue": "arXiv preprint",
+        "year": "2026",
+        "url": "https://arxiv.org/abs/2610.41496",
+        "doi": "https://doi.org/10.48550/arXiv.2610.41496",
+        "product": "x-IMU3",
+        "tags": [
+            "Medical",
+            "Rehabilitation",
+            "HCI"
+        ],
+        "reason": ""
+    },
+    {
         "authors": "Fan, Bingfei and Li, Qingguo and Wang, Chao and Liu, Tao",
         "title": "An adaptive orientation estimation method for magnetic and inertial sensors in the presence of magnetic disturbances",
         "venue": "Sensors 2017, 17, 1161",
@@ -1251,6 +1266,20 @@
             "Rehabilitation",
             "Robotics",
             "Prosthetics"
+        ],
+        "reason": ""
+    },
+    {
+        "authors": "GL Bonesi",
+        "title": "Assisted bimanual rehabilitation using IMU-based control: an early study",
+        "venue": "Masters Theses, Politecnico di Milano",
+        "year": "2025",
+        "url": "https://www.politesi.polimi.it/handle/10589/266920",
+        "doi": "https://www.politesi.polimi.it/handle/10589/266920",
+        "product": "NGIMU",
+        "tags": [
+            "Rehabilitation",
+            "Exoskeletons"
         ],
         "reason": ""
     },
@@ -3935,9 +3964,22 @@
         "reason": ""
     },
     {
-        "authors": "S Gilooly",
+        "authors": "Angela Sarni",
+        "title": "Measurement of dynamic pressure gradients on the surface of bottom resting short cylinders",
+        "venue": "Masters Theses, University of New Hampshire",
+        "year": "2020",
+        "url": "https://search.proquest.com/openview/b5956fb7c3036f265958f0495a28892b/1?pq-origsite=gscholar&cbl=51922&diss=y",
+        "doi": "https://search.proquest.com/openview/b5956fb7c3036f265958f0495a28892b/1?pq-origsite=gscholar&cbl=51922&diss=y",
+        "product": "NGIMU",
+        "tags": [
+            "Marine"
+        ],
+        "reason": ""
+    },
+    {
+        "authors": "Stephanie Gilooly",
         "title": "Measurement of dynamic pressure gradients on the surface of short cylinders",
-        "venue": "Masters Theses",
+        "venue": "Masters Theses, University of New Hampshire",
         "year": "2018",
         "url": "https://search.proquest.com/openview/c44cb45606b2ba6ed4fcb20f64dfd31d/1?pq-origsite=gscholar&cbl=18750",
         "doi": "https://search.proquest.com/openview/c44cb45606b2ba6ed4fcb20f64dfd31d/1?pq-origsite=gscholar&cbl=18750",
@@ -4942,6 +4984,19 @@
         "year": "2025",
         "url": "https://www.diva-portal.org/smash/record.jsf?pid=diva2:1976231",
         "doi": "https://urn.kb.se/resolve?urn=urn%3Anbn%3Ase%3Akth%3Adiva-365575",
+        "product": "x-IMU3",
+        "tags": [
+            "Biomechanics"
+        ],
+        "reason": ""
+    },
+    {
+        "authors": "Zhaoyuan Wan",
+        "title": "Real-time Biomechanical Analysis of Human Movements Based on Wearable Sensors and Musculoskeletal Simulation",
+        "venue": "Licentiate Theses, KTH Royal Institute of Technology",
+        "year": "2026",
+        "url": "https://www.diva-portal.org/smash/record.jsf?pid=diva2:2107351",
+        "doi": "https://www.diva-portal.org/smash/record.jsf?pid=diva2:2107351",
         "product": "x-IMU3",
         "tags": [
             "Biomechanics"

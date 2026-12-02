@@ -77,6 +77,19 @@
 		</tags>
 	</paper>
 	<paper>
+		<author>Alejandro Pascual-Valdunciel, Marcos Sacristán-Moraleda, Verónica Giménez de Béjar, Julián Benito-León, Juan Marín-Lahoz, Jaime Ibañez, and Daniel Martin</author>
+		<title>Altered Visual Hand Feedback in Virtual Reality: An Exploratory Study in Essential Tremor</title>
+		<venue>arXiv preprint</venue>
+		<year>2026</year>
+		<doi>https://doi.org/10.48550/arXiv.2610.41496</doi>
+		<product>x-IMU3</product>
+		<tags>
+			<tag>HCI</tag>
+			<tag>Medical</tag>
+			<tag>Rehabilitation</tag>
+		</tags>
+	</paper>
+	<paper>
 		<author>A Sandru, S Rabizade</author>
 		<title>An Experimental Setup for Small-Scale Model Ice Tracking</title>
 		<venue>ASME 2026 45th International Conference on Ocean, Offshore and Arctic Engineering</venue>
@@ -239,6 +252,17 @@
 		<tags>
 			<tag>Gait</tag>
 			<tag>IMU Development</tag>
+		</tags>
+	</paper>
+	<paper>
+		<author>Zhaoyuan Wan</author>
+		<title>Real-time Biomechanical Analysis of Human Movements Based on Wearable Sensors and Musculoskeletal Simulation</title>
+		<venue>Licentiate Theses, KTH Royal Institute of Technology</venue>
+		<year>2026</year>
+		<doi>https://www.diva-portal.org/smash/record.jsf?pid=diva2:2107351</doi>
+		<product>x-IMU3</product>
+		<tags>
+			<tag>Biomechanics</tag>
 		</tags>
 	</paper>
 	<paper>
@@ -433,6 +457,18 @@
 		<product>NGIMU</product>
 		<tags>
 			<tag>Mining &amp; Industry</tag>
+		</tags>
+	</paper>
+	<paper>
+		<author>GL Bonesi</author>
+		<title>Assisted bimanual rehabilitation using IMU-based control: an early study</title>
+		<venue>Masters Theses, Politecnico di Milano</venue>
+		<year>2025</year>
+		<doi>https://www.politesi.polimi.it/handle/10589/266920</doi>
+		<product>NGIMU</product>
+		<tags>
+			<tag>Exoskeletons</tag>
+			<tag>Rehabilitation</tag>
 		</tags>
 	</paper>
 	<paper>
@@ -2929,6 +2965,17 @@
 		</tags>
 	</paper>
 	<paper>
+		<author>Angela Sarni</author>
+		<title>Measurement of dynamic pressure gradients on the surface of bottom resting short cylinders</title>
+		<venue>Masters Theses, University of New Hampshire</venue>
+		<year>2020</year>
+		<doi>https://search.proquest.com/openview/b5956fb7c3036f265958f0495a28892b/1?pq-origsite=gscholar&amp;cbl=51922&amp;diss=y</doi>
+		<product>NGIMU</product>
+		<tags>
+			<tag>Marine</tag>
+		</tags>
+	</paper>
+	<paper>
 		<author>G Coviello, G Avitabile</author>
 		<title>Multiple synchronized inertial measurement unit sensor boards platform for activity monitoring</title>
 		<venue>IEEE Sensors Journal</venue>
@@ -4050,9 +4097,9 @@
 		</tags>
 	</paper>
 	<paper>
-		<author>S Gilooly</author>
+		<author>Stephanie Gilooly</author>
 		<title>Measurement of dynamic pressure gradients on the surface of short cylinders</title>
-		<venue>Masters Theses</venue>
+		<venue>Masters Theses, University of New Hampshire</venue>
 		<year>2018</year>
 		<doi>https://search.proquest.com/openview/c44cb45606b2ba6ed4fcb20f64dfd31d/1?pq-origsite=gscholar&amp;cbl=18750</doi>
 		<product>NGIMU</product>
